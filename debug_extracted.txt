@@ -1,0 +1,1819 @@
+AUTONOMOUS  14.10.2025 AN SERIES EXAM S1/S3/S5/S7     TOTAL 3210
+
+Sl No Hall  SEATING ARRANGEMENTS - NOTICE BOARD         NO. TOTAL
+
+ 1 CC 209   Class           REG.No                    17
+                                                      12
+ 2 CC 207   S3AD    S3AD1   TO      S3AD17
+                                                            46
+ 3 CC 206     S5IT  S5IT1   TO      S5IT12
+            CET415                                    17
+             S3AD   S7CSA62S7CSA53S7CSA30S7CSA38
+                    S7CSA6S7CSA15S7CSA70S7CSA56       18
+                     S7CSB50S7CSC66S7CSC5S7CSC52      12
+                    S7CSC42S7CSC40S7CSC27S7CSC19
+                                                            48
+                                       S7CSC50
+                                                      18
+                    S3AD18  TO      S3AD35
+                                                      18
+            S5IT    S5IT13  TO      S5IT24            11
+
+            CET415  S7CSC68S7ECA4S7ECA42S7ECA16        1 48
+                    S7ECA39S7ECA29S7ECA22S7ECA56
+                    S7EE34S7FT32S7FT21S7FT20S7FT23     9
+                    S7FT15S7FT27S7FT24S7FT28S7IT40
+                                                       9
+             S3AD   S3AD36  TO      S3AD53
+              S5IT
+             S5FT   S5IT25  TO      S5IT35
+            CET415
+                    S5FT1   TO      0
+            CET445
+                    S7IT3S7IT9S7IT38S7IT7S7IT8S7MA10
+                             S7ME25S7ME20S7ME18
+
+                      S7CH13S7CSA52S7CSA50S7CSA61
+                     S7CSA27S7CSA41S7CSA25S7CSA67
+
+                                        S7CSA51
+          S3AD    S3AD54  TO  S3AD59            6
+          S3CE                                  12
+          S5FT    S3CE1   TO  S3CE12
+                                                12 48
+4 CC 205          S5FT2   TO  S5FT13
+                                                18
+          CET445  S7CSA16S7CSA55S7CSA35S7CSA54
+                  S7CSA31S7CSA69S7CSA12S7CSA14  15
+                  S7CSA63S7CSA4S7CSA13S7CSA32   8
+                   S7CSA2S7CSA58S7CSA9S7CSA28
+                                                2 40
+                              S7CSA11S7CSA33
+                                                15
+          S3CE    S3CE13  TO  S3CE27
+          S5FT                                  8
+          S5EE    S5FT14  TO  S5FT21            10
+
+5 CC 204          S5EE1   TO  S5EE2             15 40
+
+          CET445   S7CSA34S7CSA3S7CSB5S7CSB11   7
+                  S7CSB19S7CSB40S7CSB25S7CSB68  8
+                  S7CSB33S7CSB29S7CSB49S7CSC26  2
+
+                        S7CSC60S7CSC20S7CSC12   15 40
+
+           S3CE   S3CE28  TO  S3CE35            15
+           S5EE
+                  S5EE3   TO  S5EE14
+          CET445
+6 CC 202          S7CSC38S7CSC3S7CSC37S7CSC34
+                  S7CSC13S7CSC41S7CSC62S7CSC48
+                   S7ECA6S7ECA19S7ECA13S7ECA7
+
+                         S7ECA1S7ECB50S7ECB36
+
+          S3CH    S3CH1   TO  S3CH7
+           S5EE
+          S5ECB   S5EE15  TO  S5EE22
+          S3CH
+                  S5ECB1  TO  S5ECB2
+
+7 CC 302          S3CH8   TO  S3CH22
+
+          CET445  S7ECB49S7ECB46S7ECB22S7ECB40
+                  S7ECB37S7ECB17S7ECB18S7ECB32
+                  S7ECB10S7ECB30S7ECB54S7ECB27
+
+                        S7ECB33S7ECB21S7ECB1
+           S5ECB   S5ECB3   TO  S5ECB14                 12
+            S3CH
+                   S3CH23   TO  S3CH40                  18
+           CET445
+8 CC 304           S7ECB9S7ECB3S7ECB20S7ECB2S7EE30            48
+                      S7FT18S7FT12S7FT26S7FT1S7FT22
+                                                        18
+                   S7FT16S7FT8S7FT6S7FT4S7IT10S7IT30
+                                     S7IT22S7IT20
+
+           S5ECB   S5ECB15  TO  S5ECB24                 10
+
+           S3CSA   S3CSA1   TO  S3CSA5                  5
+
+CET445 T62S7IT49S7IT58S7IT16S7IT61S7IT50S7IT36 9 CC 305 S7IT19S7IT43S7IT60S7IT37S7IT57S7IT56S7I 15 40
+
+                                                            S7IT6S7IT55
+
+           S3CH    S3CH41   TO  S3CH50                  10
+
+           S3CSA   S3CSA6   TO  S3CSA20                 15
+
+           S5ECB   S5ECB25  TO  S5ECB37                 10 40
+           CET445
+10 CC 309          S7IT35S7IT48S7IT2S7IT47S7IT34S7IT29  15
+                      S7IT42S7IT32S7IT24S7IT4S7MA18
+                         S7ME19S7ME6S7MT7S7MT17
+
+           S3CSA   S3CSA21  TO  S3CSA37                 17
+           S5ECB                                        7
+           S5ECA   S5ECB33  TO  S5ECB41                 5
+           CET445
+                   S5ECA1   TO  S5ECA5                  3 46
+
+11 CC 409          S7MT10S7MT12S7MT11                   14
+
+           EET435   S7CE53S7CSB56S7ECA32S7ECA60
+                   S7ECA54S7ECA49S7ECA44S7ECA21
+                   S7ECA20S7ECA15S7ECA11S7ECA24
+
+                                S7ECA45S7ME13
+           S3CSA   S3CSA38  TO  S3CSA52            15
+           S5ECA                                   10
+           EET435  S5ECA6   TO  S5ECA15
+                                                   1 40
+12 CC 407          S7ME32   TO  0
+                                                   14
+           FTT415  S7CE18S7CE17S7CE14S7CE12S7CE8
+                   S7CE7S7CE46S7CE44S7CE36S7CE52
+
+                       S7CE33S7CE32S7CE31S7CE30
+
+           S3CSA   S3CSA53  TO  S3CSA70            18
+           S5ECA                                   12
+                   S5ECA16  TO  S5ECA27
+           FTT415                                        48
+13 CC 406          S7CH6S7CH22S7CH2S7CH50S7CH39
+                   S7CH35S7CH1S7CH18S7CH40S7CH23   18
+
+                       S7CH46S7CH14S7CH5S7CSA44
+                    S7CSA66S7CSC56S7CSC53S7ECA55
+
+           S3CSA   S3CSA71  TO  0                  1
+           S3CSB
+           S5ECA   S3CSB1   TO  S3CSB17            17
+
+14 CC 405          S5ECA28  TO  S5ECA39            12 48
+
+                   S7ECA53S7ECA35S7ECA58S7ECA47
+
+           FTT415  S7IT25S7IT63S7MA7S7MA13S7ME31 S7ECA18S7ECA14S7ECB42S7ECB6 18
+
+                   S7ME40S7ME26S7ME10S7ME37S7ME42
+
+           S3CSB   S3CSB18  TO  S3CSB34            17
+           S5CSC                                   12
+           FTT415  S5CSC1   TO  S5CSC12
+                                                   5 46
+15 CC 404          S7ME36S7ME34S7ME21S7ME9S7ME2
+                                                   12
+           MET415  S7CSA49S7CSA68S7CSA64S7CSA43
+                   S7CSA10S7CSA19S7CSB43S7CSB42
+                   S7CSB39S7CSB37S7CSB16S7CSB53
+            S3CSB  S3CSB35  TO  S3CSB49             15
+           S5CSC                                    10
+                   S5CSC13  TO  S5CSC22
+           MET415                                         40
+16 CC 402          S7CSB35S7CSB52S7CSB22S7CSB28
+                    S7CSB69S7CSB48S7CSB9S7CSB3      15
+                    S7CSB67S7CSB7S7CSB6S7CSB66
+                                                    18
+                         S7CSB4S7CSB61S7CSB58       12
+
+            S3CSB  S3CSB50  TO  S3CSB67                   48
+           S5CSC
+                   S5CSC23  TO  S5CSC34             18
+           MET415
+17 DC 202           S7CSB1S7CSB57S7CSB26S7CSB2      4
+                   S7CSB55S7CSB18S7CSB54S7CSB51     11
+                   S7CSB47S7CSB44S7CSC46S7CSC43
+                   S7CSC36S7CSC55S7CSC24S7CSC45     15 40
+
+                               S7CSC14S7CSC58       10
+                                                    15
+            S3CSB  S3CSB68  TO  S3CSB71             10
+           S3CSC
+                   S3CSC1   TO  S3CSC11                   40
+           MET415
+18 DC 308           S7CSC4S7CSC35S7ECA31S7ECA27     15
+                    S7ECA37S7ECA26S7ECA52S7ECA8
+                   S7ECB48S7EE37S7EE36S7IT27S7IT64
+
+                                   S7IT59S7IT41
+
+           S5CSC   S5CSC35  TO  S5CSC44
+           S3CSC
+           S5CSC   S3CSC12  TO  S3CSC26
+
+           MET435  S5CSC45  TO  S5CSC54
+
+19 DC 403          S7CE48S7CE5S7CE10S7CE38S7CE6
+                   S7CSB64S7CSB41S7CSB45S7CSB38
+                   S7CSB13S7CSC65S7CSC39S7ECA43
+
+                               S7ECB11S7ECB13
+           S3CSC   S3CSC27  TO  S3CSC41            15
+           S5CSC                                   10
+                   S5CSC55  TO  S5CSC64
+           MET435                                        40
+20 DC 402             S7ECB8S7ECB5S7ECB52S7ECB41
+                   S7ECB28S7EE12S7EE9S7EE38S7MA12  15
+                   S7MA9S7MA5S7MA3S7MA25S7MA2
+                                                   15
+                                       S7MA22      4
+
+           S3CSC   S3CSC42  TO  S3CSC56            6 40
+           S5CSC
+            S5CSB  S5CSC65  TO  S5CSC68            12
+
+           MET435  S5CSB1   TO  S5CSB6
+
+21 DC 412          S7MA16S7MA27S7MA26S7MA1
+                   S7MA24S7MA23S7MA14S7MA21
+                   S7MA11S7MA19S7MA17S7MA15
+
+           MET445  S7CE47S7CE43S7CE35              3
+
+           S3CSC   S3CSC57  TO  S3CSC66            10
+
+22 DC 411   S5CSB  S5CSB7   TO  S5CSB16            10 30
+           MET445
+                   S7CE22S7CE28S7CE37S7CE26S7CE21  10
+                    S7CE41S7CE24S7CE9S7CE2S7CE49
+
+           S3CSC   S3CSC67  TO  S3CSC70            4
+
+           S3CY1   S3CY1    TO  S3CY8              8
+
+23 DC 408 S5CSB    S5CSB17  TO  S5CSB28            12 36
+
+           MET445  S7CH7S7CH42S7CH28S7CH24S7CH17S7CH8
+
+                   S7CH48S7ECA51S7ECA28S7ECA38S7ECA25 12
+
+                                            S7ECA36
+
+           S3CY    S3CY9    TO  S3CY23             15
+
+24 DC 407 S5CSB S5CSB30 TO S5CSB39 10 S7ECA12S7ECA3S7ECA2S7ECA17S7ECA34S 40
+
+               MET445 7ECA57S7ECB34S7ECB19S7ECB16S7IT13S7I 15
+
+                                                T31S7IT52S7IT39S7IT54S7IT12
+           S3CY    S3CY24   TO  S3CY30              7
+
+           S3ECA   S3ECA1   TO  S3ECA8              8
+
+25 DC 502 S5CSB    S5CSB40  TO  S5CSB49             10 40
+
+           MET445  S7IT46S7IT26S7IT14S7IT21S7IT23S7IT5S7IT
+
+                   1S7IT15S7IT53S7MT4S7MT1S7MT16S7MT15 15
+
+                                       S7MT14S7MT13
+
+           S3ECA   S3ECA9   TO  S3ECA23             15
+            S5CSB                                   10
+           MET445  S5CSB50  TO  S5CSB60
+                                                    5 40
+26 DC 503          S7MT9S7MT3S7MT8S7MT6S7MT5
+
+           MTT425  S7CE15S7CE51S7CE45S7CE39S7CE23 S7CE11S7CE34S7CE19S7CE20S7CE27 10
+
+           S3ECA   S3ECA24  TO  S3ECA41             18
+           S5CSB                                    8
+           S5CSA   S5CSB61  TO  S5CSB68
+                                                    4 48
+27 DC 410          S5CSA1   TO  S5CSA5
+                                                    18
+           MTT425     S7CE50S7CE16S7CE1S7CE4S7CE29
+                   S7CE40S7CH31S7CH36S7CH47S7CH38
+                   S7CH34S7CH37S7CH27S7CH25S7CH19
+
+                              S7CH15S7CH16S7CH29
+
+           S3ECA   S3ECA42  TO  S3ECA56             15
+           S5CSA
+                   S5CSA6   TO  S5CSA16             10
+           MTT425
+28 DC 511          S7CH10S7CH9S7CH4S7CH3S7CSA36           40
+                   S7CSA37S7CSA26S7CSA17S7CSA22
+                     S7CSA40S7CSA1S7CSA65S7CSA8     15
+
+                                 S7CSA7S7CSA21
+            S3ECA   S3ECA57  TO  S3ECA60              4
+            S3ECB                S3ECB8               8
+            S5CSA   S3ECB1   TO  S5CSA24
+                                                      8 32
+29 DC 510           S5CSA17  TO
+                                                      12
+            MTT425  S7CSA5S7CSA29S7CSA57S7CSA20
+                    S7CSA45S7CSA23S7CSA59S7CSA47      12
+                    S7CSA42S7CSB34S7CSB30S7CSB10
+                                                      7 32
+             S3ECB  S3ECB9   TO  S3ECB20
+            S5CSA                S5CSA32              12
+30 CRC 210          S5CSA25  TO
+            MTT425                                    10
+                    S7CSB63S7CSB70S7CSB62S7CSB32      10
+                    S7CSB27S7CSB60S7CSB31S7CSB17
+                    S7CSB14S7CSB46S7CSB12S7CSB8             30
+
+             S3ECB  S3ECB21  TO  S3ECB30              10
+            S5CSA                S5CSA42
+31 CRC 307          S5CSA33  TO                       15
+            MTT425                                    10
+                    S7CSB20S7CSB59S7CSC64S7CSC63
+                    S7CSC29S7CSC57S7CSC54S7CSC51            40
+
+                                S7CSC30S7CSC17        15
+
+             S3ECB  S3ECB31  TO  S3ECB45              15
+            S5CSA                S5CSA52              3
+                    S5CSA43  TO
+            MTT425                                    12 48
+32 CRC 309          S7CSC33S7CSC23S7CSC8S7CSC22
+                    S7CSC11S7CSC49S7CSC21S7CSC28      18
+
+                     S7CSC9S7CSC1S7CSC44S7CSC16
+                          S7ECA40S7ECA5S7ECA30
+
+             S3ECB  S3ECB46  TO  S3ECB60
+              S3EE                 S3EE3
+            S5CSA   S3EE1    TO
+                                 S5CSA64
+33 CRC 308  MTT425  S5CSA53  TO
+
+                      S7ECA50S7ECA41S7ECB55S7ECB31
+                      S7ECB39S7ECB26S7ECB12S7ECB38
+                    S7ECB35S7ECB29S7EE24S7EE16S7EE15
+
+                         S7EE8S7EE6S7EE1S7EE4S7EE17
+              S3EE  S3EE4    TO       S3EE19        15
+            S5CSA                    S5CSA68        4
+             S5CH   S5CSA65  TO
+                                      S5CH6         6 40
+34 CRC 211  MTT425  S5CH1    TO
+                                                    15
+                    S7FT35S7FT31S7FT25S7FT9S7FT19
+                    S7FT13S7FT7S7FT10S7FT2S7FT14    15
+                    S7IT33S7IT65S7IT11S7IT51S7IT17  10
+
+              S3EE  S3EE20   TO      S3EE34         4 40
+             S5CH
+            MTT425  S5CH7    TO      S5CH16         11
+
+35 RS 209   MTT435  S7IT18S7ME5S7ME30S7ME17         1
+                                                    14
+                    S7CE25S7CH45S7CH49S7CH44S7CH43
+                    S7CH30S7CH41S7CH20S7CH33S7CH32  10 40
+
+                                          S7CH26    15
+
+              S3EE           S3EE35                 15
+              S3FT                                  7
+             S5CH   S3FT1    TO      S3FT14
+                                                    3 40
+36 RS 303   MTT435  S5CH17   TO      S5CH26
+                                                    15
+                     S7CH21S7CH11S7CSA48S7CSA46
+                    S7CSA60S7CSA39S7CSA24S7CSA18
+                    S7CSB23S7CSB65S7CSB36S7CSB24
+
+                          S7CSB21S7CSB15S7CSC31
+
+              S3FT  S3FT15   TO      S3FT29
+             S5CH                    S5CH33
+              S5CE  S5CH27   TO       S5CE3
+
+37 RS 306   MTT435  S5CE1    TO
+
+                    S7CSC15S7CSC32S7ECA59S7ECA10
+                     S7ECA9S7ECB53S7ECB43S7ECB14
+                    S7ECB25S7ECB24S7ECB23S7ECB44
+
+                              S7EE27S7EE14S7EE10
+               S3IT  S3IT1   TO  S3IT18               18
+               S5CE                                   12
+                     S5CE4   TO  S5CE15
+             MTT435                                         48
+38 RS 606             S7EE7S7FT34S7FT33S7FT30S7FT29
+                       S7FT17S7FT11S7FT5S7FT3S7IT44   18
+                     S7IT45S7IT28S7MA8S7MA20S7MA6
+                                                      12
+                              S7MA4S7ME35S7ME14       6
+
+               S3IT  S3IT19  TO  S3IT30               4 30
+               S5CE
+             MTT435  S5CE16  TO  S5CE21               8
+             BTT435
+39 RS 304 A    S3IT  S7ME28S7ME1S7ME22S7ME38          12
+40 RS 304 B   S5AD
+                     S7CE42S7CSC61S7CSC25S7CSC18      6 30
+             BTT435   S7CSC10S7CSC7S7CSC6S7CSC2
+                                                      12
+                     S3IT31  TO  S3IT42
+                                 S5AD6                12
+                     S5AD1   TO
+                                                      6 30
+                     S7CSC59S7CSC47S7CSC67S7ECA48
+                     S7ECA46S7ECA33S7ECA23S7ECB7      12
+                      S7ECB15S7ECB4S7ECB51S7ECB47
+                                                      4
+               S3IT  S3IT43  TO  S3IT54               6
+              S5AD
+                     S5AD7   TO  S5AD12               5 25
+             BTT435
+41 RS-504            S7ECB45S7EE35S7EE33S7EE32S7EE31  10
+                      S7EE29S7EE25S7EE23S7EE21S7EE20
+
+                                     S7EE19S7EE18
+
+               S3IT  S3IT55  TO  S3IT58
+             S3MA
+              S5AD   S3MA1   TO  S3MA6
+
+42 RS-505    BTT435  S5AD13  TO  S5AD17
+
+                      S7EE13S7EE26S7EE11S7EE22S7EE5
+                     S7EE3S7EE39S7ME39S7ME33S7ME16
+           S3MA      S3MA7   TO       S3MA16        10
+            S5AD
+43 RS-506            S5AD18  TO       S5AD22        5 25
+           BTT435
+                     S7ME15S7ME8S7ME29S7ME27S7ME11  10
+                     S7ME41S7ME7S7ME23S7ME4S7ME12
+                                                    6
+           S3MA      S3MA17  TO       S3MA22
+            S3ME                                    15 14 39
+44 RS-703   S5AD     S3ME1   TO       S3ME16
+           BTT435                                   4
+45 DC 211   S3ME     S5AD23  TO       S5AD36        30
+            S5AD
+46 DC 602  S5MA      S7ME24S7ME43S7ME3S7MT2         611 59
+47 DC 603   S5ME
+48 R118     S5ME     S3ME17  TO       S3ME46        12
+            S5MT
+            S3MT     S5AD37  TO       S5AD42        810 18
+           S5CSA                                    21 21
+            S1CH     S5MA1   TO       S5MA17        11 1
+            S1CH
+                     S5ME1   TO       S5ME12        24
+
+                     S5ME13  TO       S5ME20        6 54
+
+                     S5MT1   TO       S5MT10        24
+
+                     S3MT1     TO     S3MT21        24
+
+                             S5CSA29                6 54
+                             S1CH68
+                                                    24
+                     S1CH1   TO       S1CH24
+
+49 R 101   S1EE      S1EE37  TO       S1EE42
+
+           S1INTMCA  S1INTMCA-1 TO S1INTMCA-24
+
+           S1CH      S1CH25  TO       S1CH48
+
+50 R 103   S1EE      S1EE43  TO       S1EE48
+
+           S1INTMCA  S1INTMCA-25 TO S1INTMCA-48
+          S1CH   S1CH49   TO           S1CH67   19
+                                        S1EE54  6
+          S1EE   S1EE49   TO       S1INTMCA-60
+                                   S3INTMCA-12  12 54
+51 R 105 S1INTMCA S1INTMCA-49 TO        S1CY5
+                                        S1CY26  12
+          S3INTMCA S3INTMCA-1 TO        S1EE58  5
+                                   S3INTMCA-33  21
+          S1CY   S1CY1    TO            S1CY47
+                                   S3INTMCA-54  4 46
+          S1CY   S1CY6    TO            S1CY62
+                                        S1CE6   21
+52 R 201  S1EE   S1EE55   TO       S3INTMCA-59
+                                   S5INTMCA-16  21 42
+          S3INTMCA S3INTMCA-13 TO       S1CE30
+                                   S5INTMCA-40  21
+          S1CY   S1CY27   TO           S1CSC57  15
+                                        S1CE46
+53 R 203                              S1ECA14   6 42
+                                   S5INTMCA-58
+          S3INTMCA S3INTMCA-34 TO  S7INTMCA-12  5
+                                                16
+          S1CY   S1CY48   TO                    24
+
+          S1CE   S1CE1    TO                    24 50
+
+54 R 206                                        2
+                                                16
+          S3INTMCA S3INTMCA-55 TO
+                                                14 60
+          S5INTMCA S5INTMCA-1 TO
+                                                18
+          S1CE   S1CE7    TO                    12
+
+55 R 106 S5INTMCA S5INTMCA-17 TO
+
+          S1CSC  S1CSC56  TO
+
+          S1CE   S1CE31   TO
+
+          S1ECA  S1ECA1   TO
+
+56 R 204
+
+          S5INTMCA S5INTMCA-41 TO
+
+          S7INTMCA S7INTMCA-1 TO
+          S1ECA  S1ECA15  TO          S1ECA44   30 60
+                                   S7INTMCA-42
+57 R 205                                        30
+                                      S1ECA67   23
+          S7INTMCA S7INTMCA-13 TO      S1ECB7
+                                   S7INTMCA-57  7 60
+          S1ECA  S1ECA45  TO       S9INTMCA-15
+                                       S1ECB37  15
+          S1ECB  S1ECB1   TO       S9INTMCA-45  15
+                                       S1ECB64
+58 R 207                                S1MT4   30 60
+                                   S9INTMCA-56
+          S7INTMCA S7INTMCA-43 TO     S1BCA20   30
+                                       S1MT33   27
+          S9INTMCA S9INTMCA-1 TO      S1BCA50
+                                                4 62
+          S1ECB  S1ECB8   TO                0
+                                      S1CSA32   11
+59 R 210                              S1BCA59   20
+                                      S3BCA22   29
+          S9INTMCA S9INTMCA-16 TO     S1CSA62
+                                      S3BCA52   30 60
+          S1ECB  S1ECB38  TO
+                                                1
+          S1MT   S1MT1    TO                    31
+
+60 R 211                                        9 62
+
+          S9INTMCA S9INTMCA-46 TO               22
+
+          S1BCA  S1BCA1   TO                    30 60
+
+          S1MT   S1MT5    TO                    30
+
+61 R 301  S1BCA  S1BCA21  TO
+
+          S1CSA  S1CSA1   TO
+
+          S1CSA  S1CSA2   TO
+
+62 R 303  S1BCA  S1BCA51  TO
+
+          S3BCA  S3BCA1   TO
+
+          S1CSA  S1CSA33  TO
+          S3BCA
+63 R 305
+
+                 S3BCA23  TO
+           S1CSA  S1CSA63  TO  S1CSA70  8
+           S1CSB               S1CSB22
+           S3BCA  S1CSB1   TO  S3BCA60  22 60
+           S1MCA               S1MCA22
+64 R 306   S1CSB  S3BCA53  TO  S1CSB38  8
+           S1MCA               S1MCA38  22
+65 R307    S1CSB  S1MCA1   TO  S1CSB58
+66 RS 203  S1MCA               S1MCA46  16 32
+67 RS 205  S1CSB  S1CSB23  TO  S1CSB71
+68 RS 403  S1CSC                S1CSC7  16
+69 RS 406  S1MCA  S1MCA23 TO   S1MCA54
+70 RS 408  S1CSC               S1CSC27  20 28
+71 RS-604  S1MCA  S1CSB39  TO  S1MCA60
+72 RS-706  S1CSC               S1CSC47  8
+73 RS-510  S1CSC  S1MCA39 TO   S1CSC69  13
+            S1ME                S1ME48
+            S1FT  S1CSB59  TO   S1FT15  7 28
+            S1AD                S1AD24
+            S1FT  S1CSC1   TO   S1FT30  8
+            S1AD                S1AD34
+            S1FT  S1MCA47 TO    S1FT45  20 26
+            S1AD                S1AD49
+                  S1CSC8   TO           6
+
+                  S1MCA55 TO            20 20
+                                        20 40
+                  S1CSC28  TO
+                                        20
+                  S1CSC48  TO
+                                        15 25
+                  S1ME29   TO
+                                        10
+                  S1FT1    TO
+                                        15 25
+                  S1AD15   TO
+                                        10
+                  S1FT16   TO
+                                        15 30
+                  S1AD25   TO
+                                        15
+                  S1FT31   TO
+
+                  S1AD35   TO
+            S1FT  S1FT46  TO  S1FT54  9
+            S1MA              S1MA7
+            S1AD  S1MA1   TO  S1AD61  7 32
+            S1CT               S1CT4
+74 CC306    S1MA  S1AD50  TO  S1MA11  12
+            S1CT              S1CT20
+75 CC307    S1ME  S1CT1   TO  S1ME60  4
+76 CRC-104  S1ME              S1ME69
+77 CRC 114  S1ME  S1MA8   TO          4
+78 DC302    S1CT                   0
+79 DC303    S1ME  S1CT5   TO  S1CT32  16 32
+80 DC 210   S1CT              S1ME21
+81 DC 307   S1ME  S1ME49  TO  S1CT52  12
+            S1CT              S1ME28
+            S1EE  S1ME61  TO  S1CT60  9
+            S1MA               S1EE6
+            S1AD  S1ME1   TO  S1MA15  1 22
+            S1EE              S1AD12
+            S1AD  S1CT21  TO  S1EE18  12
+            S1EE              S1AD14
+            S1MA  S1ME2   TO  S1EE28  20 40
+            S1MA              S1MA22
+            S1EE  S1CT33  TO  S1MA34  20
+                              S1EE36  7
+                  S1ME22  TO
+                                      86 25
+                  S1CT53  TO
+                                      4
+                  S1EE1   TO
+                                      12 12 24
+                  S1MA12  TO
+                                      2
+                  S1AD1   TO
+                                      10 19
+                  S1EE7   TO
+                                      7
+                  S1AD13  TO
+                                      128 20
+                  S1EE19  TO
+
+                  S1MA16  TO
+
+                  S1MA23  TO
+
+                  S1EE29  TO
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 209
+
+COL-1 (6 )         COL-2 ( 6)              COL-3 (6 )         COL-4 (5)
+
+S3AD        S5IT   CET415   S3AD    S5IT         CET415   S3AD    CET415
+
+1 S3AD1     S5IT1  S7CSA62  S3AD7   S5IT7        S7CSA70  S3AD13  S7CSC42
+
+2 S3AD2     S5IT2  S7CSA53  S3AD8   S5IT8        S7CSA56  S3AD14  S7CSC40
+
+3 S3AD3     S5IT3  S7CSA30  S3AD9   S5IT9        S7CSB50  S3AD15  S7CSC27
+
+4 S3AD4     S5IT4  S7CSA38  S3AD10  S5IT10       S7CSC66  S3AD16  S7CSC19
+
+5 S3AD5     S5IT5  S7CSA6   S3AD11  S5IT11       S7CSC5   S3AD17  S7CSC50
+
+6 S3AD6     S5IT6  S7CSA15  S3AD12  S5IT12       S7CSC52
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 207
+
+COL-1 ( 6)         COL-2 ( 6)              COL-3 ( 6 )    COL-4 ( 6)
+
+S3AD        S5IT   CET415   S3AD    S5IT         CET415   S3AD    CET415
+
+1 S3AD18  S5IT13   S7CSC68  S3AD24  S5IT19       S7ECA22  S3AD30  S7FT23
+
+2 S3AD19  S5IT14   S7ECA4   S3AD25  S5IT20       S7ECA56  S3AD31  S7FT15
+
+3 S3AD20  S5IT15   S7ECA42  S3AD26  S5IT21       S7EE34   S3AD32  S7FT27
+
+4 S3AD21  S5IT16   S7ECA16  S3AD27  S5IT22       S7FT32   S3AD33  S7FT24
+
+5 S3AD22  S5IT17   S7ECA39  S3AD28  S5IT23       S7FT21   S3AD34  S7FT28
+
+6 S3AD23  S5IT18   S7ECA29  S3AD29  S5IT24       S7FT20   S3AD35  S7IT40
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 206
+
+COL-1 ( 6 )        COL-2 ( 6)             COL-3 ( 6 )     COL-4 ( 6)
+
+S3AD         S5IT  CET415   S3AD    S5IT         CET415   S3AD    CET445
+
+1 S3AD36  S5IT25    S7IT3   S3AD42  S5IT31       S7ME25   S3AD48  S7CSA61
+2 S3AD37  S5IT26    S7IT9   S3AD43  S5IT32       S7ME20   S3AD49  S7CSA27
+3 S3AD38  S5IT27   S7IT38   S3AD44  S5IT33       S7ME18   S3AD50  S7CSA41
+4 S3AD39  S5IT28    S7IT7   S3AD45  S5IT34                S3AD51  S7CSA25
+5 S3AD40  S5IT29    S7IT8   S3AD46  S5IT35       CET445   S3AD52  S7CSA67
+6 S3AD41  S5IT30   S7MA10   S3AD47                        S3AD53  S7CSA51
+                                    S5FT         S7CH13
+                                                 S7CSA52
+                                    S5FT1        S7CSA50
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 205
+
+COL-1 ( 6)         COL-2 ( 6)             COL-3 (6 )      COL-4 ( 6)
+
+S3AD      S5FT     CET445   S3CE    S5FT         CET445   S3CE    CET445
+
+1 S3AD54  S5FT2    S7CSA16  S3CE1   S5FT8        S7CSA12  S3CE7   S7CSA2
+2 S3AD55  S5FT3    S7CSA55  S3CE2   S5FT9        S7CSA14  S3CE8   S7CSA58
+3 S3AD56  S5FT4    S7CSA35  S3CE3   S5FT10       S7CSA63  S3CE9   S7CSA9
+4 S3AD57  S5FT5    S7CSA54  S3CE4   S5FT11       S7CSA4   S3CE10  S7CSA28
+5 S3AD58  S5FT6    S7CSA31  S3CE5   S5FT12       S7CSA13  S3CE11  S7CSA11
+6 S3AD59  S5FT7    S7CSA69  S3CE6   S5FT13       S7CSA32  S3CE12  S7CSA33
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 204
+
+COL-1 ( 5 )       COL-2 ( 5)       COL-3 ( 5 )            COL-4 ( 5)
+
+S3CE      S5FT    CET445   S3CE    S5FT          CET445   S3CE    CET445
+
+1 S3CE13  S5FT14  S7CSA34  S3CE18  S5FT19        S7CSB40  S3CE23  S7CSB49
+2 S3CE14  S5FT15  S7CSA3   S3CE19  S5FT20        S7CSB25  S3CE24  S7CSC26
+3 S3CE15  S5FT16  S7CSB5   S3CE20  S5FT21        S7CSB68  S3CE25  S7CSC60
+4 S3CE16  S5FT17  S7CSB11  S3CE21                S7CSB33  S3CE26  S7CSC20
+5 S3CE17  S5FT18  S7CSB19  S3CE22  S5EE          S7CSB29  S3CE27  S7CSC12
+
+                                   S5EE1
+                                   S5EE2
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CC 202
+
+COL-1 ( 5 )       COL-2 ( 5)       COL-3 ( 5 )            COL-4 (5)
+
+S3CE      S5EE    CET445   S3CE    S5EE          CET445   S3CH    CET445
+
+1 S3CE28  S5EE3   S7CSC38  S3CE33  S5EE10        S7CSC41  S3CH3   S7ECA13
+2 S3CE29  S5EE5   S7CSC3   S3CE34  S5EE11        S7CSC62  S3CH4   S7ECA7
+3 S3CE30  S5EE6   S7CSC37  S3CE35  S5EE12        S7CSC48  S3CH5   S7ECA1
+4 S3CE31  S5EE8   S7CSC34          S5EE13        S7ECA6   S3CH6   S7ECB50
+5 S3CE32  S5EE9   S7CSC13  S3CH    S5EE14        S7ECA19  S3CH7   S7ECB36
+
+                           S3CH1
+                           S3CH2
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7            CC 302
+
+COL-1 ( 5 )       COL-2 ( 5)       COL-3 ( 5 )             COL-4 ( 5)
+
+S5EE      S3CH    CET445   S3CH    S5EE          CET445    S3CH    CET445
+
+1 S5EE15  S3CH8   S7ECB49  S3CH13  S5EE20        S7ECB17   S3CH18  S7ECB54
+2 S5EE16  S3CH9   S7ECB46  S3CH14  S5EE21        S7ECB18   S3CH19  S7ECB27
+3 S5EE17  S3CH10  S7ECB22  S3CH15  S5EE22        S7ECB32   S3CH20  S7ECB33
+4 S5EE18  S3CH11  S7ECB40  S3CH16                S7ECB10   S3CH21  S7ECB21
+5 S5EE19  S3CH12  S7ECB37  S3CH17  S5ECB         S7ECB30   S3CH22  S7ECB1
+
+                                   S5ECB1
+                                   S5ECB2
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7            CC 304
+
+COL-1 ( 6 )       COL-2 ( 6)                   COL-3 ( 6)  COL-4 ( 6)
+
+S5ECB     S3CH    CET445   S3CH    S5ECB CET445            S3CH    CET445
+
+1 S5ECB3  S3CH23  S7ECB9   S3CH29  S5ECB9        S7FT12    S3CH35  S7FT6
+2 S5ECB4  S3CH24  S7ECB3   S3CH30  S5ECB10       S7FT26    S3CH36  S7FT4
+3 S5ECB5  S3CH25  S7ECB20  S3CH31  S5ECB11       S7FT1     S3CH37  S7IT10
+4 S5ECB6  S3CH26  S7ECB2   S3CH32  S5ECB12       S7FT22    S3CH38  S7IT30
+5 S5ECB7  S3CH27   S7EE30  S3CH33  S5ECB13       S7FT16    S3CH39  S7IT22
+6 S5ECB8  S3CH28   S7FT18  S3CH34  S5ECB14       S7FT8     S3CH40  S7IT20
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           CC 305
+
+COL-1 ( 5 )             COL-2 ( 5)                         COL-3 ( 5 )             COL-4 ( 5)
+
+S5ECB      S3CH         CET445  S3CH            S5ECB CET445            S3CSA CET445
+
+1 S5ECB15  S3CH41       S7IT19  S3CH46          S5ECB20  S7IT56         S3CSA1   S7IT61
+2 S5ECB16  S3CH42       S7IT43  S3CH47          S5ECB21  S7IT62         S3CSA2   S7IT50
+3 S5ECB17  S3CH43       S7IT60  S3CH48          S5ECB22  S7IT49         S3CSA3   S7IT36
+4 S5ECB18  S3CH44       S7IT37  S3CH49          S5ECB23  S7IT58         S3CSA4   S7IT6
+5 S5ECB19  S3CH45       S7IT57  S3CH50          S5ECB24  S7IT16         S3CSA5   S7IT55
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           CC 309
+
+           COL-1 ( 5 )              COL-2 ( 6)             COL-3 ( 6 )              COL-( 6 )
+
+S3CSA S5ECB             CET445 S3CSA            S5ECB CET445            S3CSA CET445
+
+1 S3CSA6   S5ECB25      S7IT35  S3CSA11         S5ECB29  S7IT29         S3CSA16  S7MA18
+2 S3CSA7   S5ECB26      S7IT48  S3CSA12         S5ECB30  S7IT42         S3CSA17  S7ME19
+3 S3CSA8   S5ECB27      S7IT2   S3CSA13         S5ECB31  S7IT32         S3CSA18  S7ME6
+4 S3CSA9   S5ECB28      S7IT47  S3CSA14         S5ECB35  S7IT24         S3CSA19  S7MT7
+5 S3CSA10  S5ECB32      S7IT34  S3CSA15         S5ECB37  S7IT4          S3CSA20  S7MT17
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           CC 409
+
+           COL-1 ( 6 )              COL-2 ( 6)             COL-3 ( 6 )             COL-4 ( 5)
+
+S3CSA S5ECB             CET445 S3CSA            S5ECB EET435            S3CSA EET435
+
+1 S3CSA21  S5ECB33       S7MT10  S3CSA27        S5ECB41  S7ECA60        S3CSA33  S7ECA15
+2 S3CSA22  S5ECB34       S7MT12  S3CSA28                 S7ECA54        S3CSA34  S7ECA11
+3 S3CSA23  S5ECB36       S7MT11  S3CSA29        S5ECA    S7ECA49        S3CSA35  S7ECA24
+4 S3CSA24  S5ECB38               S3CSA30                 S7ECA44        S3CSA36  S7ECA45
+5 S3CSA25  S5ECB39      EET435   S3CSA31        S5ECA1   S7ECA21        S3CSA37  S7ME13
+6 S3CSA26  S5ECB40               S3CSA32        S5ECA2   S7ECA20
+                         S7CE53                 S5ECA3
+                        S7CSB56                 S5ECA4
+                        S7ECA32                 S5ECA5
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           CC 407
+
+           COL-1 ( 5 )              COL-2 ( 5)             COL-3 ( 5 )             COL-4 ( 6)
+
+S3CSA S5ECA             EET435 S3CSA            S5ECA FTT415            S3CSA FTT415
+
+1 S3CSA38  S5ECA6       S7ME32   S3CSA43        S5ECA11  S7CE8          S3CSA48  S7CE52
+2 S3CSA39  S5ECA7                S3CSA44        S5ECA12  S7CE7          S3CSA49  S7CE33
+3 S3CSA40  S5ECA8       FTT415   S3CSA45        S5ECA13  S7CE46         S3CSA50  S7CE32
+4 S3CSA41  S5ECA9                S3CSA46        S5ECA14  S7CE44         S3CSA51  S7CE31
+5 S3CSA42  S5ECA10      S7CE18   S3CSA47        S5ECA15  S7CE36         S3CSA52  S7CE30
+                        S7CE17
+6                       S7CE14
+                        S7CE12
+              14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        CC 406
+
+            COL-1 (6)               COL-2 ( 6)              COL-3 (6 )             COL-4 ( 6)
+
+S3CSA S5ECA             FTT415 S3CSA            S5ECA FTT415            S3CSA FTT415
+
+1 S3CSA53 S5ECA16       S7CH6    S3CSA59 S5ECA22         S7CH1          S3CSA65  S7CH5
+
+2 S3CSA54 S5ECA17       S7CH22   S3CSA60 S5ECA23         S7CH18         S3CSA66 S7CSA44
+
+3 S3CSA55 S5ECA18       S7CH2    S3CSA61 S5ECA24         S7CH40         S3CSA67 S7CSA66
+
+4 S3CSA56 S5ECA19       S7CH50   S3CSA62 S5ECA25         S7CH23         S3CSA68 S7CSC56
+
+5 S3CSA57 S5ECA20       S7CH39   S3CSA63 S5ECA26         S7CH46         S3CSA69 S7CSC53
+
+6 S3CSA58 S5ECA21       S7CH35   S3CSA64 S5ECA27         S7CH14         S3CSA70 S7ECA55
+
+              14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         CC 405
+
+           COL-1 ( 6 )              COL-2 (6)              COL-3 ( 6 )               COL-4 (6)
+
+S3CSA S5ECA             FTT415 S3CSB            S5ECA FTT415            S3CSB FTT415
+
+1 S3CSA71     S5ECA28   S7ECA53  S3CSB6         S5ECA34  S7ECB42        S3CSB12  S7ME31
+              S5ECA29   S7ECA35  S3CSB7         S5ECA35  S7ECB6
+2 S3CSB                                                                 S3CSB13  S7ME40
+
+3 S3CSB1      S5ECA30 S7ECA58    S3CSB8         S5ECA36  S7IT25         S3CSB14  S7ME26
+
+4 S3CSB2      S5ECA31 S7ECA47    S3CSB9         S5ECA37  S7IT63         S3CSB15  S7ME10
+
+5 S3CSB3      S5ECA32 S7ECA18 S3CSB10 S5ECA38            S7MA7          S3CSB16  S7ME37
+
+6 S3CSB4      S5ECA33 S7ECA14 S3CSB11 S5ECA39            S7MA13         S3CSB17  S7ME42
+      S3CSB5
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                          CC 404
+
+           COL-1 ( 6)              COL-2 (6)               COL-3 (6 )              COL-4 (5)
+
+S3CSB S5CSC            FTT415 S3CSB            S5CSC MET415            S3CSB MET415
+
+1 S3CSB18  S5CSC1      S7ME36   S3CSB24        S5CSC7   S7CSA68        S3CSB30  S7CSB42
+2 S3CSB19  S5CSC2      S7ME34   S3CSB25        S5CSC8   S7CSA64        S3CSB31  S7CSB39
+3 S3CSB20  S5CSC3      S7ME21   S3CSB26        S5CSC9   S7CSA43        S3CSB32  S7CSB37
+4 S3CSB21  S5CSC4       S7ME9   S3CSB27        S5CSC10  S7CSA10        S3CSB33  S7CSB16
+5 S3CSB22  S5CSC5       S7ME2   S3CSB28        S5CSC11  S7CSA19        S3CSB34  S7CSB53
+6 S3CSB23  S5CSC6               S3CSB29        S5CSC12  S7CSB43
+                       MET415
+
+                       S7CSA49
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                          CC 402
+
+            COL-1 (5)               COL-2 (5)             COL-3 ( 5 )              COL-4 (5)
+
+S3CSB S5CSC            MET415 S3CSB            S5CSC MET415            S3CSB MET415
+
+1 S3CSB35  S5CSC13     S7CSB35  S3CSB40        S5CSC18  S7CSB48        S3CSB45  S7CSB6
+2 S3CSB36  S5CSC14     S7CSB52  S3CSB41        S5CSC19  S7CSB9         S3CSB46  S7CSB66
+3 S3CSB37  S5CSC15     S7CSB22  S3CSB42        S5CSC20  S7CSB3         S3CSB47  S7CSB4
+4 S3CSB38  S5CSC16     S7CSB28  S3CSB43        S5CSC21  S7CSB67        S3CSB48  S7CSB61
+5 S3CSB39  S5CSC17     S7CSB69  S3CSB44        S5CSC22  S7CSB7         S3CSB49  S7CSB58
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         DC 202
+
+COL-1 ( 46)                     COL-2 ( 5 )              COL-3 ( 6)               COL-4 (6)
+
+S3CSB      S5CSC    MET415 S3CSB             S5CSC MET415             S3CSB MET415
+
+1 S3CSB50  S5CSC23  S7CSB1   S3CSB56         S5CSC29  S7CSB54         S3CSB62  S7CSC36
+2 S3CSB51  S5CSC24  S7CSB57  S3CSB57         S5CSC30  S7CSB51         S3CSB63  S7CSC55
+3 S3CSB52  S5CSC25  S7CSB26  S3CSB58         S5CSC31  S7CSB47         S3CSB64  S7CSC24
+4 S3CSB53  S5CSC26  S7CSB2   S3CSB59         S5CSC32  S7CSB44         S3CSB65  S7CSC45
+5 S3CSB54  S5CSC27  S7CSB55  S3CSB60         S5CSC33  S7CSC46         S3CSB66  S7CSC14
+6 S3CSB55  S5CSC28  S7CSB18  S3CSB61         S5CSC34  S7CSC43         S3CSB67  S7CSC58
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         DC 308
+
+COL-1 ( 5 )                     COL-2 ( 5 )              COL-3 ( 5 )              COL-4 ( 5)
+
+S3CSB      S5CSC    MET415 S3CSC             S5CSC MET415             S3CSC MET415
+
+1 S3CSB68  S5CSC35  S7CSC4   S3CSC2          S5CSC40  S7ECA26         S3CSC7   S7EE36
+2 S3CSB69  S5CSC36  S7CSC35  S3CSC3          S5CSC41  S7ECA52         S3CSC8   S7IT27
+3 S3CSB70  S5CSC37  S7ECA31  S3CSC4          S5CSC42  S7ECA8          S3CSC9   S7IT64
+4 S3CSB71  S5CSC38  S7ECA27  S3CSC5          S5CSC43  S7ECB48         S3CSC10  S7IT59
+           S5CSC39  S7ECA37  S3CSC6          S5CSC44   S7EE37         S3CSC11  S7IT41
+5 S3CSC
+
+S3CSC1
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         DC 403
+
+COL-1 ( 5 )                     COL-2 ( 5 )              COL-3 ( 5 )              COL-4 ( 5)
+
+S3CSC      S5CSC    MET435 S3CSC             S5CSC MET435             S3CSC MET435
+
+1 S3CSC12  S5CSC45  S7CE48   S3CSC17         S5CSC50  S7CSB64         S3CSC22  S7CSC65
+2 S3CSC13  S5CSC46  S7CE5    S3CSC18         S5CSC51  S7CSB41         S3CSC23  S7CSC39
+3 S3CSC14  S5CSC47  S7CE10   S3CSC19         S5CSC52  S7CSB45         S3CSC24  S7ECA43
+4 S3CSC15  S5CSC48  S7CE38   S3CSC20         S5CSC53  S7CSB38         S3CSC25  S7ECB11
+5 S3CSC16  S5CSC49  S7CE6    S3CSC21         S5CSC54  S7CSB13         S3CSC26  S7ECB13
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         DC 402
+
+COL-1 ( 5)                      COL-2 ( 5 )              COL-3 ( 5 )              COL-4 (5)
+
+S3CSC      S5CSC    MET435 S3CSC             S5CSC MET435             S3CSC MET435
+
+1 S3CSC27  S5CSC55  S7ECB8   S3CSC32         S5CSC60  S7EE12          S3CSC37  S7MA5
+2 S3CSC28  S5CSC56  S7ECB5   S3CSC33         S5CSC61   S7EE9          S3CSC38  S7MA3
+3 S3CSC29  S5CSC57  S7ECB52  S3CSC34         S5CSC62  S7EE38          S3CSC39  S7MA25
+4 S3CSC30  S5CSC58  S7ECB41  S3CSC35         S5CSC63  S7MA12          S3CSC40  S7MA2
+5 S3CSC31  S5CSC59  S7ECB28  S3CSC36         S5CSC64  S7MA9           S3CSC41  S7MA22
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                         DC 412
+
+COL-1 ( 5 )                     COL-2 ( 5 )              COL-3 ( 5 )              COL-5 ( 5)
+
+S3CSC      S5CSC    MET435 S3CSC             S5CSB MET435             S3CSC MET435
+
+1 S3CSC42  S5CSC65  S7MA16  S3CSC47          S5CSB2   S7MA23          S3CSC52  S7MA17
+2 S3CSC43  S5CSC66  S7MA27  S3CSC48          S5CSB3   S7MA14          S3CSC53  S7MA15
+3 S3CSC44  S5CSC67  S7MA26  S3CSC49          S5CSB4   S7MA21          S3CSC54
+4 S3CSC45  S5CSC68  S7MA1   S3CSC50          S5CSB5   S7MA11          S3CSC55  MET445
+5 S3CSC46           S7MA24  S3CSC51          S5CSB6   S7MA19          S3CSC56
+           S5CSB                                                                S7CE47
+                                                                                S7CE43
+           S5CSB1                                                               S7CE35
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                      DC 411
+
+COL-1 ( 5)                      COL-2 ( 5 )              COL-3 (5 )      COL-4 ( 0)
+
+S3CSC      S5CSB    MET445 S3CSC             S5CSB MET445
+
+1 S3CSC57  S5CSB7   S7CE22  S3CSC62          S5CSB12  S7CE41
+2 S3CSC58  S5CSB8   S7CE28  S3CSC63          S5CSB13  S7CE24
+3 S3CSC59  S5CSB9   S7CE37  S3CSC64          S5CSB14  S7CE9
+4 S3CSC60  S5CSB10  S7CE26  S3CSC65          S5CSB15  S7CE2
+5 S3CSC61  S5CSB11  S7CE21  S3CSC66          S5CSB16  S7CE49
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7              DC 408
+
+COL-1 ( 6 )         COL-2 ( 6 )                  COL-3 ( 6 )     COL-4 ( 2)
+
+S3CSC      S5CSB    MET445   S3CY3   S5CSB MET445
+
+1 S3CSC67  S5CSB17  S7CH7    S3CY3   S5CSB23      S7CH48
+2 S3CSC68  S5CSB18  S7CH42   S3CY4   S5CSB24      S7ECA51
+3 S3CSC69  S5CSB19  S7CH28   S3CY5   S5CSB25      S7ECA28
+4 S3CSC70  S5CSB20  S7CH24   S3CY6   S5CSB26      S7ECA38
+           S5CSB21  S7CH17   S3CY7   S5CSB27      S7ECA25
+5 S3CY1    S5CSB22  S7CH8    S3CY8   S5CSB28      S7ECA36
+
+6 S3CY1
+
+S3CY2
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7              DC 407
+
+COL-1 ( 5)          COL-2 (5 )                   COL-3 ( 5 )  COL-5 ( 5)
+
+S3CY       S5CSB    MET445   S3CY    S5CSB MET445             S3CY    MET445
+
+1 S3CY9    S5CSB30  S7ECA12  S3CY14  S5CSB35      S7ECA57     S3CY19  S7IT31
+2 S3CY10   S5CSB31  S7ECA3   S3CY15  S5CSB36      S7ECB34     S3CY20  S7IT52
+3 S3CY11   S5CSB32  S7ECA2   S3CY16  S5CSB37      S7ECB19     S3CY21  S7IT39
+4 S3CY12   S5CSB33  S7ECA17  S3CY17  S5CSB38      S7ECB16     S3CY22  S7IT54
+5 S3CY13   S5CSB34  S7ECA34  S3CY18  S5CSB39                  S3CY23  S7IT12
+                                                   S7IT13
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        DC 502
+
+COL-1 ( 4 )         COL-2 ( 5 )                          COL-3 (5 )              COL-4 (5 )
+
+S3CY       S5CSB    MET445  S3CY             S5CSB MET445            S3ECA MET445
+
+1 S3CY24   S5CSB40  S7IT46  S3CY29           S5CSB45  S7IT5          S3ECA4   S7MT1
+2 S3CY25   S5CSB41  S7IT26  S3CY30           S5CSB46  S7IT1          S3ECA5   S7MT16
+3 S3CY26   S5CSB42  S7IT14                   S5CSB47  S7IT15         S3ECA6   S7MT15
+4 S3CY27   S5CSB43  S7IT21  S3ECA            S5CSB48  S7IT53         S3ECA7   S7MT14
+5 S3CY28   S5CSB44  S7IT23                   S5CSB49  S7MT4          S3ECA8   S7MT13
+                            S3ECA1
+                            S3ECA2
+                            S3ECA3
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        DC 503
+
+COL-1 ( 4 )                     COL-2 ( 5 )  COL-3 (5 )                          COL-4 (5 )
+
+S3ECA      S5CSB    MET445 S3ECA             S5CSB    MTT425         S3ECA MTT425
+
+1 S3ECA9   S5CSB50  S7MT9   S3ECA14          S5CSB56  S7CE11         S3ECA19  S7CE15
+2 S3ECA10  S5CSB52  S7MT3   S3ECA15          S5CSB57  S7CE34         S3ECA20  S7CE51
+3 S3ECA11  S5CSB53  S7MT8   S3ECA16          S5CSB58  S7CE19         S3ECA21  S7CE45
+4 S3ECA12  S5CSB54  S7MT6   S3ECA17          S5CSB59  S7CE20         S3ECA22  S7CE39
+5 S3ECA13  S5CSB55  S7MT5   S3ECA18          S5CSB60  S7CE27         S3ECA23  S7CE23
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  DC 410
+
+COL-1 (6 )          COL-2 (6 )        COL-3 (6 )                            COL-4 (6)
+
+S3ECA      S5CSB    MTT425   S3ECA    S5CSB       MTT425       S3ECA MTT425
+
+1 S3ECA24  S5CSB61  S7CE50   S3ECA30  S5CSB67     S7CH31       S3ECA36  S7CH27
+2 S3ECA25  S5CSB62  S7CE16   S3ECA31  S5CSB68     S7CH36       S3ECA37  S7CH25
+3 S3ECA26  S5CSB63  S7CE1    S3ECA32              S7CH47       S3ECA38  S7CH19
+4 S3ECA27  S5CSB64  S7CE4    S3ECA33  S5CSA       S7CH38       S3ECA39  S7CH15
+5 S3ECA28  S5CSB65  S7CE29   S3ECA34              S7CH34       S3ECA40  S7CH16
+6 S3ECA29  S5CSB66  S7CE40   S3ECA35  S5CSA1      S7CH37       S3ECA41  S7CH29
+                                      S5CSA2
+                                      S5CSA4
+                                      S5CSA5
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  DC 511
+
+COL-1 (5)           COL-2 (5)                     COL-3 ( 5 )              COL-5 ( 5)
+
+S3ECA      S5CSA    MTT425   S3ECA    S5CSA MTT425             S3ECA MTT425
+
+1 S3ECA42  S5CSA6   S7CH10   S3ECA47  S5CSA12     S7CSA37      S3ECA52  S7CSA1
+2 S3ECA43  S5CSA7    S7CH9   S3ECA48  S5CSA13     S7CSA26      S3ECA53  S7CSA65
+3 S3ECA44  S5CSA8    S7CH4   S3ECA49  S5CSA14     S7CSA17      S3ECA54  S7CSA8
+4 S3ECA45  S5CSA9    S7CH3   S3ECA50  S5CSA15     S7CSA22      S3ECA55  S7CSA7
+5 S3ECA46  S5CSA11  S7CSA36  S3ECA51  S5CSA16     S7CSA40      S3ECA56  S7CSA21
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7              DC 510
+
+COL-1 (4)           COL-2 (4 )                   COL-3 ( 4 )  COL-5 ( 4)
+
+S3ECA      S5CSA    MTT425   S3ECB   S5CSA MTT425             S3ECB   MTT425
+
+1 S3ECA57  S5CSA17  S7CSA5   S3ECB1  S5CSA21      S7CSA45     S3ECB5  S7CSA42
+2 S3ECA58  S5CSA18  S7CSA29  S3ECB2  S5CSA22      S7CSA23     S3ECB6  S7CSB34
+3 S3ECA59  S5CSA19  S7CSA57  S3ECB3  S5CSA23      S7CSA59     S3ECB7  S7CSB30
+4 S3ECA60  S5CSA20  S7CSA20  S3ECB4  S5CSA24      S7CSA47     S3ECB8  S7CSB10
+              14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        CRC 210
+
+           COL-1 ( 4 )              COL-2 ( 4)             COL-3 ( 4 )              COL-4 (4)
+
+S3ECB S5CSA             MTT425 S3ECB            S5CSA MTT425             S3ECB MTT425
+
+1             S5CSA25   S7CSB63  S3ECB13        S5CSA29SHIFTED  S7CSB27  S3ECB17  S7CSB14
+              S5CSA26   S7CSB70                        TO R118           S3ECB18  S7CSB46
+     S3ECB9   S5CSA27   S7CSB62                                          S3ECB19  S7CSB12
+              S5CSA28   S7CSB32  S3ECB14 S5CSA30 S7CSB60                 S3ECB20  S7CSB8
+2
+                                 S3ECB15 S5CSA31 S7CSB31
+     S3ECB10
+                                 S3ECB16 S5CSA32 S7CSB17
+3
+
+     S3ECB11
+
+4
+
+     S3ECB12
+
+              14.10.2025 AN SERIES EXAM S1/S3/S5/S7                      CRC 307
+
+           COL-1 ( 6 )              COL-2 ( 6)             COL-3 ( 6)          COL-4 ( 0)
+
+S3ECB S5CSA             MTT425 S3ECB            S5CSA MTT425
+
+1 S3ECB21     S5CSA33   S7CSB20  S3ECB26        S5CSA38         S7CSC57
+2 S3ECB22     S5CSA34   S7CSB59  S3ECB27        S5CSA39         S7CSC54
+3 S3ECB23     S5CSA35   S7CSC64  S3ECB28        S5CSA40         S7CSC51
+4 S3ECB24     S5CSA36   S7CSC63  S3ECB29        S5CSA41         S7CSC30
+5 S3ECB25     S5CSA37   S7CSC29  S3ECB30        S5CSA42         S7CSC17
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                          CRC 309
+
+           COL-1 ( 5 )              COL-2 ( 5)             COL-3 ( 5 )             COL-4 ( 5)
+
+S3ECB S5CSA             MTT425 S3ECB            S5CSA MTT425            S3ECB MTT425
+
+1 S3ECB31 S5CSA43 S7CSC33 S3ECB36 S5CSA48 S7CSC49                       S3ECB41 S7CSC44
+
+2 S3ECB32 S5CSA44 S7CSC23 S3ECB37 S5CSA49 S7CSC21                       S3ECB42 S7CSC16
+
+3 S3ECB33 S5CSA45       S7CSC8   S3ECB38 S5CSA50 S7CSC28                S3ECB43 S7ECA40
+
+4 S3ECB34 S5CSA46 S7CSC22 S3ECB39 S5CSA51                S7CSC9         S3ECB44  S7ECA5
+
+5 S3ECB35 S5CSA47 S7CSC11 S3ECB40 S5CSA52                S7CSC1         S3ECB45 S7ECA30
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                          CRC 308
+
+            COL-1 (6 )              COL-2 ( 6)             COL-3 ( 5 )              COL-4 (5)
+
+S3ECB S5CSA             MTT425 S3ECB            S5CSA MTT425            S3ECB MTT425
+
+1 S3ECB46  S5CSA53      S7ECA50  S3ECB52        S5CSA59  S7ECB12        S3ECB58  S7EE15
+2 S3ECB47  S5CSA54      S7ECA41  S3ECB53        S5CSA60  S7ECB38        S3ECB59  S7EE8
+3 S3ECB48  S5CSA55      S7ECB55  S3ECB54        S5CSA61  S7ECB35        S3ECB60  S7EE6
+4 S3ECB49  S5CSA56      S7ECB31  S3ECB55        S5CSA62  S7ECB29                 S7EE1
+5 S3ECB50  S5CSA57      S7ECB39  S3ECB56        S5CSA63   S7EE24         S3EE    S7EE4
+6 S3ECB51  S5CSA58      S7ECB26  S3ECB57        S5CSA64   S7EE16                 S7EE17
+                                                                          S3EE1
+                                                                          S3EE2
+                                                                         S3EE3
+         14.10.2025 AN SERIES EXAM S1/S3/S5/S7           CRC 211
+
+COL-1 ( 5 )       COL-2 ( 5)                COL-3 ( 5 )  COL-4 ( 5)
+
+S3EE     S5CSA    MTT425  S3EE    S5CH MTT425            S3EE    MTT425
+
+1 S3EE4  S5CSA65  S7FT35  S3EE9   S5CH2         S7FT13   S3EE15  S7IT33
+2 S3EE5  S5CSA66  S7FT31  S3EE10  S5CH3         S7FT7    S3EE16  S7IT65
+3 S3EE6  S5CSA67  S7FT25  S3EE11  S5CH4         S7FT10   S3EE17  S7IT11
+4 S3EE7  S5CSA68  S7FT9   S3EE12  S5CH5         S7FT2    S3EE18  S7IT51
+5 S3EE8           S7FT19  S3EE14  S5CH6         S7FT14   S3EE19  S7IT17
+          S5CH
+
+          S5CH1
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7             RS 209
+
+COL-1 (6 )        COL-2 ( 6)       COL-3 (6 )                       COL-4 (6)
+
+S3EE      S5CH MTT425 S3EE         S5CH MTT435            S3EE MTT435
+
+1 S3EE20  S5CH7    S7IT18  S3EE25  S5CH12        S7CH45   S3EE30  S7CH41
+2 S3EE21  S5CH8    S7ME5   S3EE26  S5CH13        S7CH49   S3EE31  S7CH20
+3 S3EE22  S5CH9   S7ME30   S3EE27  S5CH14        S7CH44   S3EE32  S7CH33
+4 S3EE23  S5CH10  S7ME17   S3EE28  S5CH15        S7CH43   S3EE33  S7CH32
+5 S3EE24  S5CH11           S3EE29  S5CH16        S7CH30   S3EE34  S7CH26
+                  MTT435
+
+                  S7CE25
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7             RS 303
+
+COL-1 (5 )        COL-2 ( 5)       COL-3 (5 )                      COL-4 (5)
+
+S3EE      S5CH MTT435 S3FT         S5CH MTT435            S3FT MTT435
+
+1 S3EE35  S5CH17  S7CH21   S3FT5   S5CH22        S7CSA39  S3FT10  S7CSB36
+          S5CH18  S7CH11   S3FT6   S5CH23        S7CSA24  S3FT11  S7CSB24
+2 S3FT    S5CH19  S7CSA48  S3FT7   S5CH24        S7CSA18  S3FT12  S7CSB21
+          S5CH20  S7CSA46  S3FT8   S5CH25        S7CSB23  S3FT13  S7CSB15
+3 S3FT1   S5CH21  S7CSA60  S3FT9   S5CH26        S7CSB65  S3FT14  S7CSC31
+4 S3FT2
+5 S3FT3
+
+S3FT4
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7             RS 306
+
+COL-1 (5 )        COL-2 ( 5)       COL-3 (5 )                      COL-4 (5)
+
+S3FT      S5CH MTT435 S3FT         S5CH MTT435            S3FT MTT435
+
+1 S3FT15  S5CH27  S7CSC15  S3FT20  S5CH32        S7ECB53  S3FT25  S7ECB23
+2 S3FT16  S5CH28  S7CSC32  S3FT21  S5CH33        S7ECB43  S3FT26  S7ECB44
+3 S3FT17  S5CH29  S7ECA59  S3FT22                S7ECB14  S3FT27   S7EE27
+4 S3FT18  S5CH30  S7ECA10  S3FT23  S5CE          S7ECB25  S3FT28   S7EE14
+5 S3FT19  S5CH31  S7ECA9   S3FT24                S7ECB24  S3FT29   S7EE10
+                                   S5CE1
+                                   S5CE2
+
+                                   S5CE3
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7           RS 606
+
+COL-1 (6 )        COL-2 ( 6)       COL-3 (6 )                 COL-4 (6)
+
+S3IT      S5CE MTT435      S3IT    S5CE MTT435            S3IT    MTT435
+
+1 S3IT1   S5CE4   S7EE7    S3IT7   S5CE10        S7FT11   S3IT13  S7MA8
+2 S3IT2   S5CE5   S7FT34   S3IT8   S5CE11        S7FT5    S3IT14  S7MA20
+3 S3IT3   S5CE6   S7FT33   S3IT9   S5CE12        S7FT3    S3IT15  S7MA6
+4 S3IT4   S5CE7   S7FT30   S3IT10  S5CE13        S7IT44   S3IT16  S7MA4
+5 S3IT5   S5CE8   S7FT29   S3IT11  S5CE14        S7IT45   S3IT17  S7ME35
+6 S3IT6   S5CE9   S7FT17   S3IT12  S5CE15        S7IT28   S3IT18  S7ME14
+   14.10.2025 AN      SERIES EXAM S1/S3/S5/S7   RS 304 A
+
+         COL-1 ( 6 )  COL-2 ( 6 )  COL-3 ( 6 )  COL-4 ( 6 )  COL-5 ( 6)
+
+         S3IT         S5CE         MTT435       S3IT         BTT435
+
+1  S3IT19             S5CE16       S7ME28       S3IT25       S7CSC25
+
+2  S3IT20             S5CE17       S7ME1        S3IT26       S7CSC18
+
+3  S3IT21             S5CE18       S7ME22       S3IT27       S7CSC10
+
+4  S3IT22             S5CE19       S7ME38       S3IT28       S7CSC7
+                      S5CE20
+5  S3IT23                          BTT435       S3IT29       S7CSC6
+
+6  S3IT24             S5CE21       S7CE42       S3IT30       S7CSC2
+
+                                   S7CSC61
+
+   14.10.2025 AN      SERIES EXAM S1/S3/S5/S7   RS 304 B
+
+         COL-1 ( 6 )  COL-2 ( 6 )  COL-3 ( 6 )  COL-4 ( 6 )  COL-5 ( 6)
+
+         S3IT         S5AD         BTT435       S3IT         BTT435
+
+1 S3IT31              S5AD1        S7CSC59      S3IT37       S7ECA23
+2 S3IT32              S5AD2        S7CSC47
+3 S3IT33              S5AD3        S7CSC67      S3IT38       S7ECB7
+4 S3IT34              S5AD4        S7ECA48
+5 S3IT35              S5AD5        S7ECA46      S3IT39       S7ECB15
+6 S3IT36              S5AD6        S7ECA33
+                                                S3IT40       S7ECB4
+
+                                                S3IT41       S7ECB51
+
+                                                S3IT42       S7ECB47
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                     RS-504
+
+   COL-1 ( 6)    COL-2 ( 6)    COL-3 ( 6)     COL-4 ( 6)     COL-5 ( 6)
+
+           S3IT          S5AD         BTT435           S3IT       BTT435
+
+1  S3IT43        S5AD7         S7ECB45        S3IT49                S7EE25
+                 S5AD8          S7EE35        S3IT50                S7EE23
+2  S3IT44        S5AD9          S7EE33        S3IT51                S7EE21
+                 S5AD10         S7EE32        S3IT52                S7EE20
+3  S3IT45        S5AD11         S7EE31        S3IT53                S7EE19
+                 S5AD12         S7EE29        S3IT54                S7EE18
+4  S3IT46
+                                                             RS-505
+5  S3IT47
+                                                             COL-5 ( 5)
+6  S3IT48
+                                                                  BTT435
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7
+                                                                    S7EE3
+   COL-1 ( 5)    COL-2 ( 5)    COL-3 ( 5)     COL-4 ( 5)            S7EE39
+                                                                   S7ME39
+           S3IT          S5AD         BTT435          S3MA         S7ME33
+                                                                   S7ME16
+1  S3IT55        S5AD13        S7EE13         S3MA2
+                 S5AD14        S7EE26         S3MA3
+2  S3IT56        S5AD15        S7EE11         S3MA4
+                 S5AD16        S7EE22         S3MA5
+3  S3IT57        S5AD17        S7EE5          S3MA6
+
+4  S3IT58
+
+5  S3MA
+
+   S3MA1
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                   RS-506
+
+   COL-1 ( 5)   COL-2 ( 5)    COL-3 ( 5)     COL-4 ( 5)    COL-5 ( 5)
+
+          S3MA          S5AD         BTT435          S3MA       BTT435
+
+1  S3MA7        S5AD18        S7ME15         S3MA12              S7ME41
+                S5AD19        S7ME8          S3MA13               S7ME7
+2  S3MA8        S5AD20        S7ME29         S3MA14              S7ME23
+                S5AD21        S7ME27         S3MA15               S7ME4
+3  S3MA9        S5AD22        S7ME11         S3MA16              S7ME12
+
+4  S3MA10
+
+5  S3MA11
+
+                14.10.2025 AN SERIES EXAM S1/S3/S5/S7                    RS-703
+
+   COL-1 ( 7)   COL-2 ( 7)    COL-3 ( 7)     COL-4 ( 7)    COL-5 ( 7)    COL-6 ( 7)
+
+          S3MA          S5AD         BTT435          S3ME        S5AD          S3ME
+
+1  S3MA17       S5AD23        S7ME24         S3ME2         S5AD30              S3ME10
+                S5AD24        S7ME43         S3ME4         S5AD31              S3ME11
+2  S3MA18       S5AD25        S7ME3          S3ME5         S5AD32              S3ME12
+                S5AD26        S7MT2          S3ME6         S5AD33              S3ME13
+3  S3MA19       S5AD27                       S3ME7         S5AD34              S3ME14
+                S5AD28                       S3ME8         S5AD35              S3ME15
+4  S3MA20       S5AD29                       S3ME9         S5AD36              S3ME16
+
+5  S3MA21
+
+6  S3MA22
+
+7  S3ME
+
+   S3ME1
+14.10.2025 AN SERIES EXAM S1/S3/S5/S7                   DC 211
+
+COL-1 ( 12 )  COL-2 ( 12 )  COL-3 ( 12 )  COL-4 ( 12 )           COL-5 ( 12)
+
+S3ME          S5AD          S3ME          S5MA                  S5ME
+
+ 1 S3ME17     S5AD37        S3ME29        S5MA10        S5ME7
+ 2 S3ME18     S5AD38        S3ME30        S5MA13        S5ME8
+ 3 S3ME19     S5AD39        S3ME31        S5MA14        S5ME9
+ 4 S3ME20     S5AD40        S3ME32        S5MA16        S5ME10
+ 5 S3ME21     S5AD41        S3ME33        S5MA17        S5ME11
+ 6 S3ME22     S5AD42        S3ME34                      S5ME12
+ 7 S3ME23                   S3ME35        S5ME
+ 8 S3ME24     S5MA          S3ME36                      S3ME
+ 9 S3ME25                   S3ME37        S5ME1
+10 S3ME26     S5MA1         S3ME43        S5ME2         S3ME40
+11 S3ME27     S5MA3         S3ME38        S5ME3         S3ME41
+12 S3ME28     S5MA4         S3ME39        S5ME4         S3ME42
+              S5MA7                       S5ME5         S3ME44
+              S5MA8                       S5ME6         S3ME45
+
+              S5MA9                                     S3ME46
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                     DC 602
+
+           COL-1 ( 6 )  COL-2 ( 6 )  COL-3 ( 6 )  COL-4 (6)           COL-5 (6)
+
+         S5ME            S5ME         S5MT        S5MT              S5MT
+
+1 S5ME13                S5ME17        S5MT1        S5MT5              S5MT9
+2 S5ME14                S5ME18        S5MT2        S5MT6             S5MT10
+3 S5ME15                S5ME19        S5MT3        S5MT7
+4 S5ME16                S5ME20        S5MT4        S5MT8
+
+5
+
+6
+
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                     DC 603
+
+           COL-1 ( 6 )  COL-2 ( 6 )  COL-3 ( 6 )  COL-4 (6)           COL-5 (6)
+
+          S3MT           S3MT         S3MT        S3MT               S3MT
+
+1 S3MT1                  S3MT5        S3MT9       S3MT17             S3MT18
+2 S3MT2                  S3MT6       S3MT10       S3MT13             S3MT16
+3 S3MT3                  S3MT7       S3MT11       S3MT14             S3MT19
+4 S3MT4                  S3MT8       S3MT12       S3MT15             S3MT20
+                                                                     S3MT21
+5
+
+6
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                               R 101
+
+             COL 1(8)                       COL 1(8)                       COL 1(8)
+
+       S1CH  S1EE      S1INTMCA     S1CH    S1EE      S1INTMCA      S1CH   S1EE      S1INTMCA
+1 S1CH1                                                            S1CH17
+2 S1CH2      S1EE37    S1INTMCA-1   S1CH9   S1EE39    S1INTMCA-9   S1CH18  S1EE41    S1INTMCA-17
+3 S1CH3      S1EE38    S1INTMCA-2   S1CH10  S1EE40    S1INTMCA-10  S1CH19  S1EE42    S1INTMCA-18
+4 S1CH4                S1INTMCA-3   S1CH11            S1INTMCA-11  S1CH20            S1INTMCA-19
+5 S1CH5                S1INTMCA-4   S1CH12            S1INTMCA-12  S1CH21            S1INTMCA-20
+6 S1CH6                S1INTMCA-5   S1CH13            S1INTMCA-13  S1CH22            S1INTMCA-21
+7 S1CH7                S1INTMCA-6   S1CH14            S1INTMCA-14  S1CH23            S1INTMCA-22
+8 S1CH8                S1INTMCA-7   S1CH15            S1INTMCA-15  S1CH24            S1INTMCA-23
+                       S1INTMCA-8   S1CH16            S1INTMCA-16                    S1INTMCA-24
+
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                               R 103
+
+             COL 1(8)                       COL 2(8)                       COL 3(8)
+
+       S1CH  S1EE      S1INTMCA     S1CH    S1EE      S1INTMCA      S1CH   S1EE      S1INTMCA
+1 S1CH25                                                           S1CH41
+2 S1CH26     S1EE43    S1INTMCA-25  S1CH33  S1EE45    S1INTMCA-33  S1CH42  S1EE47    S1INTMCA-41
+3 S1CH27     S1EE44    S1INTMCA-26  S1CH34  S1EE46    S1INTMCA-34  S1CH43  S1EE48    S1INTMCA-42
+4 S1CH28               S1INTMCA-27  S1CH35            S1INTMCA-35  S1CH44            S1INTMCA-43
+5 S1CH29               S1INTMCA-28  S1CH36            S1INTMCA-36  S1CH45            S1INTMCA-44
+6 S1CH30               S1INTMCA-29  S1CH37            S1INTMCA-37  S1CH46            S1INTMCA-45
+7 S1CH31               S1INTMCA-30  S1CH38            S1INTMCA-38  S1CH47            S1INTMCA-46
+8 S1CH32               S1INTMCA-31  S1CH39            S1INTMCA-39  S1CH48            S1INTMCA-47
+                       S1INTMCA-32  S1CH40            S1INTMCA-40                    S1INTMCA-48
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                               R 105
+
+             COL 1(8)                       COL 2(8)                       COL 3(8)
+
+       S1CH  S1EE      S1INTMCA     S1CH    S1EE      S1INTMCA      S1CH   S1EE      S3INTMCA
+1 S1CH49
+2 S1CH50     S1EE49    S1INTMCA-49  S1CH57  S1EE51    S1INTMCA-57  S1CH65  S1EE53    S3INTMCA-5
+3 S1CH51     S1EE50    S1INTMCA-50  S1CH58  S1EE52    S1INTMCA-58  S1CH66  S1EE54    S3INTMCA-6
+4 S1CH52               S1INTMCA-51  S1CH59            S1INTMCA-59  S1CH67            S3INTMCA-7
+5 S1CH53               S1INTMCA-52  S1CH60            S1INTMCA-60                    S3INTMCA-8
+6 S1CH54               S1INTMCA-53  S1CH61                          S1CY             S3INTMCA-9
+7 S1CH55               S1INTMCA-54  S1CH62              S3INTMCA                     S3INTMCA-10
+8 S1CH56               S1INTMCA-55  S1CH63                         S1CY1             S3INTMCA-11
+                       S1INTMCA-56  S1CH64            S3INTMCA-1   S1CY2             S3INTMCA-12
+                                                      S3INTMCA-2   S1CY3
+                                                      S3INTMCA-3   S1CY4
+                                                      S3INTMCA-4   S1CY5
+
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                              R 201
+
+             COL 1(7)                       COL 2(7)                       COL 3(7)
+
+       S1CY  S1EE      S3INTMCA     S1CY    S1EE      S3INTMCA      S1CY                    S3INTMCA
+
+1 S1CY6      S1EE55    S3INTMCA-13  S1CY13  S1EE57    S3INTMCA-20  S1CY20                 S3INTMCA-27
+2 S1CY7      S1EE56    S3INTMCA-14  S1CY14  S1EE58    S3INTMCA-21  S1CY21                 S3INTMCA-28
+3 S1CY8                S3INTMCA-15  S1CY15            S3INTMCA-22  S1CY22                 S3INTMCA-29
+4 S1CY9                S3INTMCA-16  S1CY16            S3INTMCA-23  S1CY23                 S3INTMCA-30
+5 S1CY10               S3INTMCA-17  S1CY17            S3INTMCA-24  S1CY24                 S3INTMCA-31
+6 S1CY11               S3INTMCA-18  S1CY18            S3INTMCA-25  S1CY25                 S3INTMCA-32
+7 S1CY12               S3INTMCA-19  S1CY19            S3INTMCA-26  S1CY26                 S3INTMCA-33
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                                      R 203
+
+             COL 1(7)                           COL 2(7)                           COL 3(8)
+
+       S1CY            S3INTMCA         S1CY              S3INTMCA          S1CY                    S3INTMCA
+
+1 S1CY27               S3INTMCA-34      S1CY34            S3INTMCA-41      S1CY41                 S3INTMCA-48
+2 S1CY28               S3INTMCA-35      S1CY35            S3INTMCA-42      S1CY42                 S3INTMCA-49
+3 S1CY29               S3INTMCA-36      S1CY36            S3INTMCA-43      S1CY43                 S3INTMCA-50
+4 S1CY30               S3INTMCA-37      S1CY37            S3INTMCA-44      S1CY44                 S3INTMCA-52
+5 S1CY31               S3INTMCA-38      S1CY38            S3INTMCA-45      S1CY45                 S3INTMCA-51
+6 S1CY32               S3INTMCA-39      S1CY39            S3INTMCA-46      S1CY46                 S3INTMCA-53
+7 S1CY33               S3INTMCA-40      S1CY40            S3INTMCA-47      S1CY47                 S3INTMCA-54
+
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                                      R 206
+
+       S1CY  COL 1(7)                   S1CY    COL 2(7)                    S1CY   COL 3(7)
+1 S1CY48                                                                   S1CY62
+2 S1CY49                      S3INTMCA                           S5INTMCA                           S5INTMCA
+3 S1CY50                                                                    S1CE                  S5INTMCA-10
+4 S1CY51               S3INTMCA-55      S1CY55            S5INTMCA-3       S1CE1                  S5INTMCA-11
+5 S1CY52               S3INTMCA-56      S1CY56            S5INTMCA-4       S1CE2                  S5INTMCA-12
+6 S1CY53               S3INTMCA-57      S1CY57            S5INTMCA-5       S1CE3                  S5INTMCA-13
+7 S1CY54               S3INTMCA-58      S1CY58            S5INTMCA-6       S1CE4                  S5INTMCA-14
+                       S3INTMCA-59      S1CY59            S5INTMCA-7       S1CE5                  S5INTMCA-15
+                                        S1CY60            S5INTMCA-8       S1CE6                  S5INTMCA-16
+                         S5INTMCA       S1CY61            S5INTMCA-9
+
+                       S5INTMCA-1
+
+                       S5INTMCA-2
+             14.10.2025 AN SERIES EXAM S1/S3/S5/S7                              R 106
+
+             COL 1(8)                       COL 2(8)                       COL 3(8)
+
+       S1CE  S1CSC     S5INTMCA     S1CE    S1CSC     S5INTMCA      S1CE                    S5INTMCA
+
+1 S1CE7      S1CSC56   S5INTMCA-17  S1CE15  S1CSC57   S5INTMCA-25  S1CE23                 S5INTMCA-33
+2 S1CE8                S5INTMCA-18  S1CE16            S5INTMCA-26  S1CE24                 S5INTMCA-34
+3 S1CE9                S5INTMCA-19  S1CE17            S5INTMCA-27  S1CE25                 S5INTMCA-35
+4 S1CE10               S5INTMCA-20  S1CE18            S5INTMCA-28  S1CE26                 S5INTMCA-36
+5 S1CE11               S5INTMCA-21  S1CE19            S5INTMCA-29  S1CE27                 S5INTMCA-37
+6 S1CE12               S5INTMCA-22  S1CE20            S5INTMCA-30  S1CE28                 S5INTMCA-38
+7 S1CE13               S5INTMCA-23  S1CE21            S5INTMCA-31  S1CE29                 S5INTMCA-39
+                14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        R 204
+
+      COL 1(8)                COL 2(7)              COL-3(7)        COL-4(8)
+
+S1CE       S5INTMCA     S1CE     S5INTMCA     S1CE     S5INTMCA     S1ECA    S7INTMCA
+
+1 S1CE31   S5INTMCA-41  S1CE39   S5INTMCA-49  S1CE46   S5INTMCA-56  S1ECA7   S7INTMCA-5
+2 S1CE32   S5INTMCA-42  S1CE40   S5INTMCA-50  S1ECA    S5INTMCA-57  S1ECA8   S7INTMCA-6
+3 S1CE33   S5INTMCA-43  S1CE41   S5INTMCA-51           S5INTMCA-58  S1ECA9   S7INTMCA-7
+4 S1CE34   S5INTMCA-44  S1CE42   S5INTMCA-52  S1ECA1                S1ECA10  S7INTMCA-8
+5 S1CE35   S5INTMCA-45  S1CE43   S5INTMCA-53  S1ECA2     S7INTMCA   S1ECA11  S7INTMCA-9
+6 S1CE36   S5INTMCA-46  S1CE44   S5INTMCA-54  S1ECA3                S1ECA12  S7INTMCA-10
+7 S1CE37   S5INTMCA-47  S1CE45   S5INTMCA-55  S1ECA4   S7INTMCA-1   S1ECA13  S7INTMCA-11
+8 S1CE38   S5INTMCA-48                        S1ECA5   S7INTMCA-2   S1ECA14  S7INTMCA-12
+                                              S1ECA6   S7INTMCA-3
+                                                       S7INTMCA-4
+
+                14.10.2025 AN SERIES EXAM S1/S3/S5/S7                        R 205
+
+      COL 1(8)                COL 2(7)              COL-3(7)        COL-4(8)
+
+S1ECA      S7INTMCA     S1ECA    S7INTMCA     S1ECA    S7INTMCA     S1ECA    S7INTMCA
+
+1 S1ECA15  S7INTMCA-13  S1ECA23  S7INTMCA-21  S1ECA30  S7INTMCA-28  S1ECA37  S7INTMCA-35
+2 S1ECA16  S7INTMCA-14  S1ECA24  S7INTMCA-22  S1ECA31  S7INTMCA-29  S1ECA38  S7INTMCA-36
+3 S1ECA17  S7INTMCA-15  S1ECA25  S7INTMCA-23  S1ECA32  S7INTMCA-30  S1ECA39  S7INTMCA-37
+4 S1ECA18  S7INTMCA-16  S1ECA26  S7INTMCA-24  S1ECA33  S7INTMCA-31  S1ECA40  S7INTMCA-38
+5 S1ECA19  S7INTMCA-17  S1ECA27  S7INTMCA-25  S1ECA34  S7INTMCA-32  S1ECA41  S7INTMCA-39
+6 S1ECA20  S7INTMCA-18  S1ECA28  S7INTMCA-26  S1ECA35  S7INTMCA-33  S1ECA42  S7INTMCA-40
+7 S1ECA21  S7INTMCA-19  S1ECA29  S7INTMCA-27  S1ECA36  S7INTMCA-34  S1ECA43  S7INTMCA-41
+8 S1ECA22  S7INTMCA-20                                              S1ECA44  S7INTMCA-42
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                             R 207
+
+COL 1(8)                COL 2(7)              COL-3(7)              COL-4(8)
+
+S1ECA      S7INTMCA     S1ECA    S7INTMCA     S1ECA    S9INTMCA     S1ECA    S9INTMCA
+
+1 S1ECA45  S7INTMCA-43  S1ECA53  S7INTMCA-51  S1ECA60  S9INTMCA-1   S1ECA67  S9INTMCA-8
+2 S1ECA46  S7INTMCA-44  S1ECA54  S7INTMCA-52  S1ECA61  S9INTMCA-2    S1ECB   S9INTMCA-9
+3 S1ECA47  S7INTMCA-45  S1ECA55  S7INTMCA-53  S1ECA62  S9INTMCA-3            S9INTMCA-10
+4 S1ECA48  S7INTMCA-46  S1ECA56  S7INTMCA-54  S1ECA63  S9INTMCA-4   S1ECB1   S9INTMCA-11
+5 S1ECA49  S7INTMCA-47  S1ECA57  S7INTMCA-55  S1ECA64  S9INTMCA-5   S1ECB2   S9INTMCA-12
+6 S1ECA50  S7INTMCA-48  S1ECA58  S7INTMCA-56  S1ECA65  S9INTMCA-6   S1ECB3   S9INTMCA-13
+7 S1ECA51  S7INTMCA-49  S1ECA59  S7INTMCA-57  S1ECA66  S9INTMCA-7   S1ECB4   S9INTMCA-14
+8 S1ECA52  S7INTMCA-50                                              S1ECB5   S9INTMCA-15
+                                                                    S1ECB6
+                                                                    S1ECB7
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                             R 210
+
+COL 1(8)                COL 2(7)              COL-3(7)              COL-4(8)
+
+S1ECB      S9INTMCA     S1ECB    S9INTMCA     S1ECB    S9INTMCA     S1ECB    S9INTMCA
+
+1 S1ECB8   S9INTMCA-16  S1ECB16  S9INTMCA-24  S1ECB23  S9INTMCA-31  S1ECB30  S9INTMCA-38
+2 S1ECB9   S9INTMCA-17  S1ECB17  S9INTMCA-25  S1ECB24  S9INTMCA-32  S1ECB31  S9INTMCA-39
+3 S1ECB10  S9INTMCA-18  S1ECB18  S9INTMCA-26  S1ECB25  S9INTMCA-33  S1ECB32  S9INTMCA-40
+4 S1ECB11  S9INTMCA-19  S1ECB19  S9INTMCA-27  S1ECB26  S9INTMCA-34  S1ECB33  S9INTMCA-41
+5 S1ECB12  S9INTMCA-20  S1ECB20  S9INTMCA-28  S1ECB27  S9INTMCA-35  S1ECB34  S9INTMCA-42
+6 S1ECB13  S9INTMCA-21  S1ECB21  S9INTMCA-29  S1ECB28  S9INTMCA-36  S1ECB35  S9INTMCA-43
+7 S1ECB14  S9INTMCA-22  S1ECB22  S9INTMCA-30  S1ECB29  S9INTMCA-37  S1ECB36  S9INTMCA-44
+8 S1ECB15  S9INTMCA-23                                              S1ECB37  S9INTMCA-45
+                   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                   R 211
+
+         COL 1(8)               COL 2(8)        COL-3(7)                COL-4(8)
+
+   S1ECB   S9INTMCA       S1ECB    S9INTMCA     S1ECB     S1BCA   S1ECB    S1BCA
+
+1 S1ECB38  S9INTMCA-46    S1ECB46  S9INTMCA-54  S1ECB54  S1BCA6   S1ECB61  S1BCA13
+2 S1ECB39  S9INTMCA-47    S1ECB47  S9INTMCA-55  S1ECB55  S1BCA7   S1ECB62  S1BCA14
+3 S1ECB40  S9INTMCA-48    S1ECB48  S9INTMCA-56  S1ECB56  S1BCA8   S1ECB63  S1BCA15
+4 S1ECB41  S9INTMCA-49    S1ECB49               S1ECB57  S1BCA9   S1ECB64  S1BCA16
+5 S1ECB42  S9INTMCA-50    S1ECB50      S1BCA    S1ECB58  S1BCA10           S1BCA17
+6 S1ECB43  S9INTMCA-51    S1ECB51               S1ECB59  S1BCA11    S1MT   S1BCA18
+7 S1ECB44  S9INTMCA-52    S1ECB52     S1BCA1    S1ECB60  S1BCA12           S1BCA19
+8 S1ECB45  S9INTMCA-53    S1ECB53     S1BCA2                       S1MT1   S1BCA20
+                                      S1BCA3                       S1MT2
+                                      S1BCA4                       S1MT3
+                                      S1BCA5                       S1MT4
+
+                   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                   R 301
+
+         COL 1(8)               COL 2(7)        COL-3(7)                COL-4(8)
+
+   S1MT            S1BCA  S1MT     S1BCA        S1MT      S1BCA   S1MT     S1BCA
+
+1  S1MT5   S1BCA21        S1MT13   S1BCA29      S1MT20   S1BCA36  S1MT27   S1BCA43
+           S1BCA22        S1MT14   S1BCA30      S1MT21   S1BCA37  S1MT28   S1BCA44
+2  S1MT6   S1BCA23        S1MT15   S1BCA31      S1MT22   S1BCA38  S1MT29   S1BCA45
+           S1BCA24        S1MT16   S1BCA32      S1MT23   S1BCA39  S1MT30   S1BCA46
+3  S1MT7   S1BCA25        S1MT17   S1BCA33      S1MT24   S1BCA40  S1MT31   S1BCA47
+           S1BCA26        S1MT18   S1BCA34      S1MT25   S1BCA41  S1MT32   S1BCA48
+4  S1MT8   S1BCA27        S1MT19   S1BCA35      S1MT26   S1BCA42  S1MT33   S1BCA49
+           S1BCA28                                                S1CSA    S1BCA50
+5  S1MT9
+                                                                  S1CSA1
+6 S1MT10
+
+7 S1MT11
+
+8 S1MT12
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  R 303
+
+COL 1(8)            COL 2(8)          COL-3(8)           COL-4(7)
+
+S1CSA      S1BCA    S1CSA    S1BCA    S1CSA       S3BCA  S1CSA    S3BCA
+
+1 S1CSA2   S1BCA51  S1CSA10  S1BCA59  S1CSA18  S3BCA8    S1CSA26  S3BCA16
+2 S1CSA3   S1BCA52  S1CSA11   S3BCA   S1CSA19  S3BCA9    S1CSA27  S3BCA17
+3 S1CSA4   S1BCA53  S1CSA12           S1CSA20  S3BCA10   S1CSA28  S3BCA18
+4 S1CSA5   S1BCA54  S1CSA13  S3BCA1   S1CSA21  S3BCA11   S1CSA29  S3BCA19
+5 S1CSA6   S1BCA55  S1CSA14  S3BCA2   S1CSA22  S3BCA12   S1CSA30  S3BCA20
+6 S1CSA7   S1BCA56  S1CSA15  S3BCA3   S1CSA23  S3BCA13   S1CSA31  S3BCA21
+7 S1CSA8   S1BCA57  S1CSA16  S3BCA4   S1CSA24  S3BCA14   S1CSA32  S3BCA22
+8 S1CSA9   S1BCA58  S1CSA17  S3BCA5   S1CSA25  S3BCA15
+                             S3BCA6
+                             S3BCA7
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  R 305
+
+COL 1(8)            COL 2(7)          COL-3(7)           COL-4(8)
+
+S1CSA      S3BCA    S1CSA    S3BCA    S1CSA       S3BCA  S1CSA    S3BCA
+
+1 S1CSA33  S3BCA23  S1CSA41  S3BCA31  S1CSA48  S3BCA38   S1CSA55  S3BCA45
+2 S1CSA34  S3BCA24  S1CSA42  S3BCA32  S1CSA49  S3BCA39   S1CSA56  S3BCA46
+3 S1CSA35  S3BCA25  S1CSA43  S3BCA33  S1CSA50  S3BCA40   S1CSA57  S3BCA47
+4 S1CSA36  S3BCA26  S1CSA44  S3BCA34  S1CSA51  S3BCA41   S1CSA58  S3BCA48
+5 S1CSA37  S3BCA27  S1CSA45  S3BCA35  S1CSA52  S3BCA42   S1CSA59  S3BCA49
+6 S1CSA38  S3BCA28  S1CSA46  S3BCA36  S1CSA53  S3BCA43   S1CSA60  S3BCA50
+7 S1CSA39  S3BCA29  S1CSA47  S3BCA37  S1CSA54  S3BCA44   S1CSA61  S3BCA51
+8 S1CSA40  S3BCA30                                       S1CSA62  S3BCA52
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  R 306
+
+COL 1(8)            COL 2(7)          COL-3(7)           COL-4(8)
+
+S1CSA      S3BCA    S1CSB    S1MCA    S1CSB       S1MCA  S1CSB    S1MCA
+
+1 S1CSA63  S3BCA53  S1CSB1   S1MCA1   S1CSB8   S1MCA8    S1CSB15  S1MCA15
+2 S1CSA64  S3BCA54  S1CSB2   S1MCA2   S1CSB9   S1MCA9    S1CSB16  S1MCA16
+3 S1CSA65  S3BCA55  S1CSB3   S1MCA3   S1CSB10  S1MCA10   S1CSB17  S1MCA17
+4 S1CSA66  S3BCA56  S1CSB4   S1MCA4   S1CSB11  S1MCA11   S1CSB18  S1MCA18
+5 S1CSA67  S3BCA57  S1CSB5   S1MCA5   S1CSB12  S1MCA12   S1CSB19  S1MCA19
+6 S1CSA68  S3BCA58  S1CSB6   S1MCA6   S1CSB13  S1MCA13   S1CSB20  S1MCA20
+7 S1CSA69  S3BCA59  S1CSB7   S1MCA7   S1CSB14  S1MCA14   S1CSB21  S1MCA21
+8 S1CSA70  S3BCA60                                       S1CSB22  S1MCA22
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7                  R307
+
+COL 1(4)            COL 2(4)          COL-3(4)           COL-4(4)
+
+S1CSB      S1MCA    S1CSB    S1MCA    S1CSB       S1MCA  S1CSB    S1MCA
+
+1 S1CSB23  S1MCA23  S1CSB27  S1MCA27  S1CSB31  S1MCA31   S1CSB35  S1MCA35
+2 S1CSB24  S1MCA24  S1CSB28  S1MCA28  S1CSB32  S1MCA32   S1CSB36  S1MCA36
+3 S1CSB25  S1MCA25  S1CSB29  S1MCA29  S1CSB33  S1MCA33   S1CSB37  S1MCA37
+4 S1CSB26  S1MCA26  S1CSB30  S1MCA30  S1CSB34  S1MCA34   S1CSB38  S1MCA38
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7           RS 203
+
+COL-1 (5 )          COL-2 ( 5)        COL-3 (5)                COL-4 (5)
+
+S1CSB      S1MCA    S1CSB    S1MCA    S1CSB       S1MCA    S1CSB    S1MCA
+
+1 S1CSB39  S1MCA39  S1CSB44  S1MCA41  S1CSB49     S1MCA43  S1CSB54  S1MCA45
+2 S1CSB40  S1MCA40  S1CSB45  S1MCA42  S1CSB50     S1MCA44  S1CSB55  S1MCA46
+3 S1CSB41           S1CSB46           S1CSB51              S1CSB56
+4 S1CSB42           S1CSB47           S1CSB52              S1CSB57
+5 S1CSB43           S1CSB48           S1CSB53              S1CSB58
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7           RS 205
+
+COL-1 (5 )          COL-2 ( 5)        COL-3 (5)                COL-4 (5)
+
+S1CSB      S1MCA    S1CSB    S1MCA    S1CSB       S1MCA    S1CSC    S1MCA
+
+1 S1CSB59  S1MCA47  S1CSB64  S1MCA49  S1CSB69     S1MCA51  S1CSC3   S1MCA53
+2 S1CSB60  S1MCA48  S1CSB65  S1MCA50  S1CSB70     S1MCA52  S1CSC4   S1MCA54
+3 S1CSB61           S1CSB66           S1CSB71              S1CSC5
+4 S1CSB62           S1CSB67                                S1CSC6
+5 S1CSB63           S1CSB68            S1CSC               S1CSC7
+
+                                      S1CSC1
+                                      S1CSC2
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7               RS 403
+
+COL-1 (5 )          COL-2 ( 5)        COL-3 (5 )                       COL-4 (5)
+
+S1CSC      S1MCA    S1CSC    S1MCA    S1CSC       S1MCA     S1CSC
+
+1 S1CSC8   S1MCA55  S1CSC13  S1MCA57  S1CSC18     S1MCA59  S1CSC23
+2 S1CSC9   S1MCA56  S1CSC14  S1MCA58  S1CSC19     S1MCA60  S1CSC24
+3 S1CSC10           S1CSC15           S1CSC20              S1CSC25
+4 S1CSC11           S1CSC16           S1CSC21              S1CSC26
+5 S1CSC12           S1CSC17           S1CSC22              S1CSC27
+
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7               RS 406
+
+COL-1 (5 )          COL-2 ( 5)        COL-3 (5 )                       COL-4 (5)
+
+S1CSC               S1CSC             S1CSC                 S1CSC
+
+1 S1CSC28           S1CSC33           S1CSC38              S1CSC43
+2 S1CSC29           S1CSC34           S1CSC39              S1CSC44
+3 S1CSC30           S1CSC35           S1CSC40              S1CSC45
+4 S1CSC31           S1CSC36           S1CSC41              S1CSC46
+5 S1CSC32           S1CSC37           S1CSC42              S1CSC47
+           14.10.2025 AN SERIES EXAM S1/S3/S5/S7          RS 408
+
+COL-1 (5 )         COL-2 ( 5)       COL-3 (5 )                COL-4 (5)
+
+S1CSC      S1ME    S1CSC    S1ME    S1CSC         S1ME    S1CSC    S1ME
+
+1 S1CSC48  S1ME29  S1CSC53  S1ME34  S1CSC60       S1ME39  S1CSC65  S1ME44
+2 S1CSC49  S1ME30  S1CSC54  S1ME35  S1CSC61       S1ME40  S1CSC66  S1ME45
+3 S1CSC50  S1ME31  S1CSC55  S1ME36  S1CSC62       S1ME41  S1CSC67  S1ME46
+4 S1CSC51  S1ME32  S1CSC58  S1ME37  S1CSC63       S1ME42  S1CSC68  S1ME47
+5 S1CSC52  S1ME33  S1CSC59  S1ME38  S1CSC64       S1ME43  S1CSC69  S1ME48
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           RS-604
+
+   COL-1 ( 5)     COL-2 ( 5)      COL-3 ( 5)       COL-4 ( 5)      COL-5 ( 5)
+
+            S1FT            S1AD             S1FT            S1AD          S1FT
+
+1  S1FT1          S1AD15          S1FT6            S1AD20                 S1FT11
+                  S1AD16          S1FT7            S1AD21                 S1FT12
+2  S1FT2          S1AD17          S1FT8            S1AD22                 S1FT13
+                  S1AD18          S1FT9            S1AD23                 S1FT14
+3  S1FT3          S1AD19          S1FT10           S1AD24                 S1FT15
+
+4  S1FT4
+
+5  S1FT5
+   14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           RS-706
+
+   COL-1 ( 5)     COL-2 ( 5)      COL-3 ( 5)       COL-4 ( 5)      COL-5 ( 5)
+
+            S1FT            S1AD             S1FT            S1AD          S1FT
+
+1  S1FT16         S1AD25          S1FT21           S1AD30                 S1FT26
+                  S1AD26          S1FT22           S1AD31                 S1FT27
+2  S1FT17         S1AD27          S1FT23           S1AD32                 S1FT28
+                  S1AD28          S1FT24           S1AD33                 S1FT29
+3  S1FT18         S1AD29          S1FT25           S1AD34                 S1FT30
+
+4  S1FT19
+
+5  S1FT20
+
+                  14.10.2025 AN SERIES EXAM S1/S3/S5/S7                           RS-510
+
+   COL-1 ( 5)     COL-2 ( 5)      COL-3 ( 5)       COL-4 ( 5)      COL-5 ( 5)     COL-6 ( 5)
+
+            S1FT            S1AD             S1FT            S1AD          S1FT           S1AD
+
+1  S1FT31         S1AD35          S1FT36           S1AD40          S1FT41                S1AD45
+                  S1AD36          S1FT37           S1AD41          S1FT42                S1AD46
+2  S1FT32         S1AD37          S1FT38           S1AD42          S1FT43                S1AD47
+                  S1AD38          S1FT39           S1AD43          S1FT44                S1AD48
+3  S1FT33         S1AD39          S1FT40           S1AD44          S1FT45                S1AD49
+
+4  S1FT34
+
+5  S1FT35
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7            CC306
+
+COL 1(4)          COL 2(4)        COL-3(4)         COL-4(4)
+
+S1FT      S1AD    S1FT    S1AD    S1FT    S1AD     S1MA    S1CT
+
+1 S1FT46  S1AD50  S1FT50  S1AD54  S1FT54  S1AD58   S1MA4   S1CT1
+2 S1FT47  S1AD51  S1FT51  S1AD55   S1MA   S1AD59   S1MA5   S1CT2
+3 S1FT48  S1AD52  S1FT52  S1AD56          S1AD60   S1MA6   S1CT3
+4 S1FT49  S1AD53  S1FT53  S1AD57  S1MA1   S1AD61   S1MA7   S1CT4
+                                  S1MA2
+                                  S1MA3
+
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7            CC307
+
+COL 1(4)          COL 2(4)        COL-3(4)         COL-4(4)
+
+S1MA      S1CT    S1ME    S1CT    S1ME    S1CT     S1ME    S1CT
+
+1 S1MA8   S1CT5   S1ME49  S1CT9   S1ME53  S1CT13   S1ME57  S1CT17
+2 S1MA9   S1CT6   S1ME50  S1CT10  S1ME54  S1CT14   S1ME58  S1CT18
+3 S1MA10  S1CT7   S1ME51  S1CT11  S1ME55  S1CT15   S1ME59  S1CT19
+4 S1MA11  S1CT8   S1ME52  S1CT12  S1ME56  S1CT16   S1ME60  S1CT20
+
+14.10.2025 AN     SERIES EXAM S1/S3/S5/S7 CRC-104
+
+COL 1(4)          COL 2(4)        COL-3(4)
+
+S1ME      S1CT    S1ME    S1CT    S1ME    S1CT
+
+1 S1ME61  S1CT21  S1ME65  S1CT25  S1ME69  S1CT29
+2 S1ME62  S1CT22  S1ME66  S1CT26   S1ME   S1CT30
+3 S1ME63  S1CT23  S1ME67  S1CT27          S1CT31
+4 S1ME64  S1CT24  S1ME68  S1CT28  S1ME1   S1CT32
+         14.10.2025 AN SERIES EXAM S1/S3/S5/S7           COL-4 ( 4) CRC 114 COL-5 ( 4)
+
+COL-1 ( 4 )      COL-2 ( 4)           COL-3 ( 4 )
+
+S1ME     S1CT    S1ME   S1CT    S1ME               S1CT  S1ME    S1CT    S1ME    S1CT
+
+1 S1ME2  S1CT33  S1ME6  S1CT37  S1ME10  S1CT41           S1ME14  S1CT45  S1ME18  S1CT49
+2 S1ME3  S1CT34  S1ME7  S1CT38  S1ME11  S1CT42           S1ME15  S1CT46  S1ME19  S1CT50
+3 S1ME4  S1CT35  S1ME8  S1CT39  S1ME12  S1CT43           S1ME16  S1CT47  S1ME20  S1CT51
+4 S1ME5  S1CT36  S1ME9  S1CT40  S1ME13  S1CT44           S1ME17  S1CT48  S1ME21  S1CT52
+          14.10.2025 AN SERIES EXAM S1/S3/S5/S7                       DC302
+
+COL 1(4)          COL 2(3)                 COL-3(3)           COL-4(4)
+
+S1ME      S1CT    S1ME    S1CT                          S1CT  S1MA    S1EE
+
+1 S1ME22  S1CT53  S1ME26  S1CT57           S1CT60             S1MA12  S1EE3
+2 S1ME23  S1CT54  S1ME27  S1CT58            S1EE              S1MA13  S1EE4
+3 S1ME24  S1CT55  S1ME28  S1CT59                              S1MA14  S1EE5
+4 S1ME25  S1CT56                           S1EE1              S1MA15  S1EE6
+                                           S1EE2
+
+14.10.2025 AN     SERIES EXAM S1/S3/S5/S7  DC303
+
+COL 1(4)          COL 2(4)                 COL-3(4)
+
+S1AD      S1EE    S1AD    S1EE    S1AD     S1EE
+
+1 S1AD1   S1EE7   S1AD5   S1EE11  S1AD9    S1EE15
+2 S1AD2   S1EE8   S1AD6   S1EE12  S1AD10   S1EE16
+3 S1AD3   S1EE9   S1AD7   S1EE13  S1AD11   S1EE17
+4 S1AD4   S1EE10  S1AD8   S1EE14  S1AD12   S1EE18
+
+14.10.2025 AN     SERIES EXAM S1/S3/S5/S7  DC 210
+
+COL 1(3)          COL 2(3)                 COL-3(4)
+
+S1AD      S1EE    S1MA    S1EE    S1MA     S1EE
+
+1 S1AD13  S1EE19  S1MA16  S1EE22  S1MA19   S1EE25
+2 S1AD14  S1EE20  S1MA17  S1EE23  S1MA20   S1EE26
+          S1EE21  S1MA18  S1EE24  S1MA21   S1EE27
+3                                 S1MA22   S1EE28
+4
+s 14.10.2025 AN SERIES EXAM S1/S3/S5/S7      DC 307
+
+COL 1(4)   COL 2(4)   COL-3(4)   COL-4(4)   COL-5(4)
+
+     S1MA       S1EE       S1MA       S1EE       S1MA
+
+1 S1MA23   S1EE29     S1MA27     S1EE33         S1MA31
+2 S1MA24   S1EE30     S1MA28     S1EE34         S1MA32
+3 S1MA25   S1EE31     S1MA29     S1EE35         S1MA33
+4 S1MA26   S1EE32     S1MA30     S1EE36         S1MA34
+
